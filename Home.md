@@ -1,4 +1,4 @@
 Welcome to the doc wiki!
 
-
+딥러닝-접근법   
 https://github.com/smart1004/doc/wiki/%EB%94%A5%EB%9F%AC%EB%8B%9D-%EC%A0%91%EA%B7%BC%EB%B2%95
