@@ -1,3 +1,7 @@
+class specific recall   
+https://www.researchgate.net/figure/Population-cumulative-confusion-matrix-showing-classification-accuracy-for-the-best_fig4_228812391
+
+
 한글 좋다
 http://bcho.tistory.com/1206   
 
