@@ -1,3 +1,7 @@
+3개의 클래스에 대해 설명을 하고 있다
+http://nate9389.tistory.com/1138    
+
+
 class specific recall   
 https://www.researchgate.net/figure/Population-cumulative-confusion-matrix-showing-classification-accuracy-for-the-best_fig4_228812391
 
