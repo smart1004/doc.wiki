@@ -1,3 +1,6 @@
+멀티 클래스   
+https://docs.aws.amazon.com/ko_kr/machine-learning/latest/dg/multiclass-classification.html   
+
 3개의 클래스에 대해 설명을 하고 있다
 http://nate9389.tistory.com/1138    
 
