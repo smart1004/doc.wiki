@@ -8,3 +8,5 @@ https://towardsdatascience.com/auto-keras-or-how-you-can-create-a-deep-learning-
 
 
 UCB acquisition function   
+http://sanghyukchun.github.io/99/  ★★★
+
