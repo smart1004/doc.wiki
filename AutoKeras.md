@@ -10,3 +10,4 @@ https://towardsdatascience.com/auto-keras-or-how-you-can-create-a-deep-learning-
 UCB acquisition function   
 http://sanghyukchun.github.io/99/  ★★★
 
+https://towardsdatascience.com/automated-machine-learning-hyperparameter-tuning-in-python-dfda59b72f8a   
