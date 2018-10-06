@@ -31,4 +31,6 @@ to make sure it's properly sorted, matching the ticks.
 
 https://stackoverflow.com/questions/19233771/sklearn-plot-confusion-matrix-with-labels
 
-https://stackoverflow.com/questions/19233771/sklearn-plot-confusion-matrix-with-labels
+https://www.programcreek.com/python/example/87183/sklearn.metrics.confusion_matrix
+
+
