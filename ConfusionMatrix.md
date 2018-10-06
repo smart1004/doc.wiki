@@ -1,6 +1,8 @@
 Convert scikit-learn confusion matrix to pandas DataFrame   *****
-
 https://gist.github.com/nickynicolson/202fe765c99af49acb20ea9f77b6255e    
+
+@ Pretty print for sklearn confusion matrix   
+https://gist.github.com/zachguo/10296432   
 
 
 멀티 클래스   
