@@ -1,3 +1,8 @@
+Convert scikit-learn confusion matrix to pandas DataFrame   *****
+
+https://gist.github.com/nickynicolson/202fe765c99af49acb20ea9f77b6255e    
+
+
 멀티 클래스   
 https://docs.aws.amazon.com/ko_kr/machine-learning/latest/dg/multiclass-classification.html   
 
