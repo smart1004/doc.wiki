@@ -4,7 +4,8 @@ https://gist.github.com/nickynicolson/202fe765c99af49acb20ea9f77b6255e
 @ Pretty print for sklearn confusion matrix   
 https://gist.github.com/zachguo/10296432   
 
-=====
+=====    
+
 def confusion_matrix(y_true=None, y_pred=None, labels=None):
     '''
     Dataframe of confusion matrix. Rows are actual, and columns are predicted.
