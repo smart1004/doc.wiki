@@ -4,7 +4,29 @@ https://gist.github.com/nickynicolson/202fe765c99af49acb20ea9f77b6255e
 @ Pretty print for sklearn confusion matrix   
 https://gist.github.com/zachguo/10296432   
 
+=====
+def confusion_matrix(y_true=None, y_pred=None, labels=None):
+    '''
+    Dataframe of confusion matrix. Rows are actual, and columns are predicted.
 
+    Parameters
+    ----------
+    y_true : array
+    y_pred : array
+    labels : list-like
+
+    Returns
+    -------
+    confusion_matrix : DataFrame
+    '''
+    df = (pd.DataFrame(metrics.confusion_matrix(y_true, y_pred),
+                       index=labels, columns=labels)
+            .rename_axis("actual")
+            .rename_axis("predicted", axis=1))
+    return df 
+
+
+===========
 멀티 클래스   
 https://docs.aws.amazon.com/ko_kr/machine-learning/latest/dg/multiclass-classification.html   
 
