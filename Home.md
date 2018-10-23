@@ -6,7 +6,7 @@ https://github.com/smart1004/doc/wiki/%EB%94%A5%EB%9F%AC%EB%8B%9D-%EC%A0%91%EA%B
 중앙대 김중헌 교수
 blog.naver.com/global783
 
-pip intall kornlpy
+pip intall konlpy
 
 install-tensorflow
 
