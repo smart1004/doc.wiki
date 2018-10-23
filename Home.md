@@ -9,5 +9,8 @@ blog.naver.com/global783
 pip intall kornlpy
 
 install-tensorflow
-https://github.com/smart1004/learn_src/wiki/install-tensorflow
+
+https://github.com/smart1004/learn_src/wiki/tensorflow_install
+
+
 
