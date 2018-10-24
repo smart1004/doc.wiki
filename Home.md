@@ -4,6 +4,7 @@ Welcome to the doc wiki!
 https://github.com/smart1004/doc/wiki/%EB%94%A5%EB%9F%AC%EB%8B%9D-%EC%A0%91%EA%B7%BC%EB%B2%95
 
 중앙대 김중헌 교수
+https://blog.naver.com/hidoooo
 blog.naver.com/global783
 
 pip intall konlpy
