@@ -11,7 +11,6 @@ conda install -c conda-forge keras
 
 conda install -c conda-forge konlpy
 
-
 https://konlpy-ko.readthedocs.io/ko/v0.4.3/install/#id2
 
 pip install JPype1-0.6.3-cp35-cp35m-win_amd64.whl    
@@ -19,6 +18,9 @@ pip install JPype1-0.6.3-cp35-cp35m-win_amd64.whl
 pip install konlpy    
 
 pip install numpy  #새로 까지 되더라
+pip install BeautifulSoup
+
+@@@@@@@@@@@
 
 You are using pip version 10.0.1, however version 18.1 is available.
 You should consider upgrading via the 'python -m pip install --upgrade pip' command.
