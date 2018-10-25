@@ -1,22 +1,22 @@
 Anaconda  설치
 
-conda create -n TF python=3.5 
-conda activate TF : 실행한다
+conda create -n TF9 python=3.5  
+activate TF9 : 실행한다   
 
-python -m pip install --upgrade pip
+python -m pip install --upgrade pip   
 
 conda install -c conda-forge tensorflow : 얘로 하면 에러 안난다.  
 
 conda install -c conda-forge keras
 
 conda install -c conda-forge konlpy
-pip install konlpy
-
-pip install --trusted-host pypi.python.org konlpy
-
- error: Microsoft Visual C++ 14.0 is required. Get it with "Microsoft Visual C++ Build Tools": https://visualstudio.microsoft.com/downloads/
 
 
+https://konlpy-ko.readthedocs.io/ko/v0.4.3/install/#id2
+
+pip install JPype1-0.6.3-cp35-cp35m-win_amd64.whl    
+
+pip install konlpy    
 
 You are using pip version 10.0.1, however version 18.1 is available.
 You should consider upgrading via the 'python -m pip install --upgrade pip' command.
