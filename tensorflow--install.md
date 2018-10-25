@@ -46,6 +46,6 @@ pip install matplotlib
 jupyter notebook
 C:\ProgramFiles\Anaconda3\
 python -m ipykernel install --user --name TF9 --display-name "Python_TF9"
-
+https://stackoverflow.com/questions/39604271/conda-environments-not-showing-up-in-jupyter-notebook
 
 
