@@ -1,5 +1,8 @@
 Welcome to the doc wiki!
 
+https://github.com/smart1004/doc/wiki/konlpy-customized_konlpy   
+
+
 
 tf-idf   @@@@
 https://blog.naver.com/happyrachy/221285427229   
