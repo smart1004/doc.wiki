@@ -31,4 +31,13 @@ https://www.jetbrains.com/pycharm/download/#section=windows
 ㅇ윈도우 라이버러리 설치
 http://pythonkim.tistory.com/m/78
 
+pip install newspaper <-- 이건 안된다.
+pip install newspaper3k
+
+BeautifulSoup
+pip install BeautifulSoup4
+
+pip install  keras
+pip install sklearn
+pip install matplotlib
 
