@@ -41,3 +41,6 @@ pip install  keras
 pip install sklearn
 pip install matplotlib
 
+아나콘다 설치를 잘해라. 에러 난다.
+설치는 C:\ProgramFiles 와 같이 해라.
+자바에서 C:\Program Files   빈칸있으니 konlpy에서 에러난다
