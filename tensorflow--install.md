@@ -4,11 +4,8 @@ conda create -n TF9 python=3.5
 activate TF9 : 실행한다   
 
 python -m pip install --upgrade pip   
-
-conda install -c conda-forge tensorflow : 얘로 하면 에러 안난다.  
-
-conda install -c conda-forge keras
-
+conda install -c conda-forge tensorflow : 얘로 하면 에러 안난다.   
+conda install -c conda-forge keras 
 conda install -c conda-forge konlpy
 
 https://konlpy-ko.readthedocs.io/ko/v0.4.3/install/#id2
