@@ -18,22 +18,15 @@ pip install JPype1-0.6.3-cp35-cp35m-win_amd64.whl
 
 pip install konlpy    
 
+pip install numpy  #새로 까지 되더라
+
 You are using pip version 10.0.1, however version 18.1 is available.
 You should consider upgrading via the 'python -m pip install --upgrade pip' command.
-
-
 
 pycharm 설치
 https://www.jetbrains.com/pycharm/download/#section=windows
 
-
-
- building '_jpype' extension
-  error: Microsoft Visual C++ 14.0 is required. Get it with "Microsoft Visual C++ Build Tools": https://visualstudio.microsoft.com/downloads/
-
-
- 
-
+ㅇ윈도우 라이버러리 설치
 http://pythonkim.tistory.com/m/78
 
 
