@@ -55,3 +55,6 @@ https://m.blog.naver.com/PostView.nhn?blogId=anthouse28&logNo=221102899331&proxy
 
 
 C:₩Users₩dojang>C:₩Users₩dojang₩Anaconda3₩python.exe -m notebook --notebook-dir C:₩project
+
+
+(TF9) C:\ProgramFiles\Anaconda3\envs\TF9\Scripts>jupyter-notebook
