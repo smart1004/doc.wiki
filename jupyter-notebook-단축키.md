@@ -5,7 +5,7 @@ http://driz2le.tistory.com/200
 
 □ Jupyter notebook 명령키 일람
 
- 
+ A 	 insert cell above
 
 Command Mode (press Esc to enable)		Edit Mode (press Enter to enable)	
 Enter 	 enter edit mode		Tab 	 code completion or indent	
@@ -25,6 +25,7 @@ Up 	 select cell above		Ctrl-Right 	 go one word right
 K 	 select cell above		Ctrl-Backspace 	 delete word before	
 Down 	 select cell below		Ctrl-Delete 	 delete word after	
 J 	 select cell below		Esc 	 command mode	
+
 A 	 insert cell above		Ctrl-M 	 command mode	
 B 	 insert cell below		Shift-Enter 	 run cell, select below	
 X 	 cut selected cell		Ctrl-Enter 	 run cell	
