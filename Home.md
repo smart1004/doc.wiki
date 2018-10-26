@@ -24,5 +24,6 @@ install-tensorflow
 
 https://github.com/smart1004/learn_src/wiki/tensorflow_install
 
-
+한국통신학회 kics
+ 
 
