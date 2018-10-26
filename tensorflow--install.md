@@ -49,3 +49,4 @@ python -m ipykernel install --user --name TF9 --display-name "Python_TF9"
 https://stackoverflow.com/questions/39604271/conda-environments-not-showing-up-in-jupyter-notebook
 
 
+pip install gensim-3.6.0-cp35-cp35m-win_amd64.whl
