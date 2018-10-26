@@ -5,6 +5,7 @@ https://github.com/smart1004/doc/wiki/konlpy-customized_konlpy
 machine learning in action pdf 머신 러닝 인 액션   
 머신 러닝 an algorithimic perspective   
 
+Big Java
 
 tf-idf   @@@@
 https://blog.naver.com/happyrachy/221285427229   
