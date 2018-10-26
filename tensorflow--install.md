@@ -52,3 +52,6 @@ https://stackoverflow.com/questions/39604271/conda-environments-not-showing-up-i
 pip install gensim-3.6.0-cp35-cp35m-win_amd64.whl
 
 https://m.blog.naver.com/PostView.nhn?blogId=anthouse28&logNo=221102899331&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F
+
+
+C:₩Users₩dojang>C:₩Users₩dojang₩Anaconda3₩python.exe -m notebook --notebook-dir C:₩project
