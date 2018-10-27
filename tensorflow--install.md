@@ -63,3 +63,7 @@ pip install --upgrade keras
 pip install pylint
 
 pip install absl-py  #경로 에러나서
+
+
+pip install pygame
+
