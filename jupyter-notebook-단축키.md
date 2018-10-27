@@ -5,7 +5,9 @@ http://driz2le.tistory.com/200
 
 □ Jupyter notebook 명령키 일람
 
- A 	 insert cell above
+A : insert cell above
+X  : cut selected cells
+
 
 Command Mode (press Esc to enable)		Edit Mode (press Enter to enable)	
 Enter 	 enter edit mode		Tab 	 code completion or indent	
