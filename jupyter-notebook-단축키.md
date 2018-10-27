@@ -26,12 +26,12 @@ R 	 to raw		        Ctrl-Shift-Z 	 redo
 Up 	 select cell above		Ctrl-Right 	 go one word right	
 K 	 select cell above		Ctrl-Backspace 	 delete word before	
 Down 	 select cell below		Ctrl-Delete 	 delete word after	
-J 	 select cell below		Esc 	 command mode	
+J 	 select cell below		Esc 	 command mode	   
 
-A 	 insert cell above		Ctrl-M 	 command mode	
-B 	 insert cell below		Shift-Enter 	 run cell, select below	
-X 	 cut selected cell		Ctrl-Enter 	 run cell	
-C 	 copy selected cell		Alt-Enter 	 run cell, insert below	
+A 	 insert cell above		Ctrl-M 	 command mode	    
+B 	 insert cell below		Shift-Enter 	 run cell, select below	     
+X 	 cut selected cell		Ctrl-Enter 	 run cell	   
+C 	 copy selected cell		Alt-Enter 	 run cell, insert below	   
 
 Shift-V 	 paste cell above		Ctrl-Shift-Subtract 	 split cell	
 
