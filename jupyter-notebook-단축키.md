@@ -16,7 +16,7 @@ Ctrl-Enter 	 run cell		Ctrl-] 	 indent
 Alt-Enter 	 run cell, insert below		Ctrl-[ 	 dedent	
 Y 	 to code		Ctrl-A 	 select all	
 M 	 to markdown		Ctrl-Z 	 undo	
-R 	 to raw		Ctrl-Shift-Z 	 redo	
+R 	 to raw		        Ctrl-Shift-Z 	 redo	
 1	 to heading 1		Ctrl-Y 	 redo	
 2	 to heading 2		Ctrl-Home 	 go to cell start	
 3	 to heading 3		Ctrl-Up 	 go to cell start	
@@ -32,6 +32,7 @@ A 	 insert cell above		Ctrl-M 	 command mode
 B 	 insert cell below		Shift-Enter 	 run cell, select below	
 X 	 cut selected cell		Ctrl-Enter 	 run cell	
 C 	 copy selected cell		Alt-Enter 	 run cell, insert below	
+
 Shift-V 	 paste cell above		Ctrl-Shift-Subtract 	 split cell	
 
 @@@@@@@@@@@
