@@ -1,5 +1,9 @@
 Welcome to the doc wiki!
 
+ㅁ jupyter-notebook  
+https://github.com/smart1004/doc/wiki/jupyter-notebook-%EB%8B%A8%EC%B6%95%ED%82%A4    
+
+
 https://github.com/smart1004/doc/wiki/konlpy-customized_konlpy   
 
 machine learning in action pdf 머신 러닝 인 액션   
