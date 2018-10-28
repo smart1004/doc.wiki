@@ -1,7 +1,12 @@
 https://pinkwink.kr/1120
 
 > 테마 적용 
+jt -fs 12 -tfs 12 -nfs 11 -ofs 12 -cellw 980 -T -f hack -N   
+
+jt -cellw 980 -fs 12  -ofs 11   
+
 jt -r
+
 jt -cellw 980 -fs 12  
 
 
