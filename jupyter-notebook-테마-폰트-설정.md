@@ -1,6 +1,6 @@
-https://pinkwink.kr/1120
-
 > 테마 적용 
+jt -fs 12  -ofs 11   
+
 jt -fs 12 -tfs 12 -nfs 11 -ofs 12 -cellw 980 -T -f hack -N   
 
 jt -cellw 980 -fs 12  -ofs 11   
@@ -9,6 +9,7 @@ jt -r
 
 jt -cellw 980 -fs 12  
 
+https://pinkwink.kr/1120
 
 jt -t chesterish -cellw 980   
 jt -t chesterish -f roboto -fs 12 -cellw 90% -lineh 170 -T -ofs 11
@@ -71,3 +72,7 @@ C:\Users\kusun\.jupyter\custom\
 http://blog.naver.com/PostView.nhn?blogId=websearch&logNo=221386387940&redirect=Dlog&widgetTypeCall=true&directAccess=false
 
 jupyter notebook font in windows anaconda
+
+
+별로 좋지 않다
+https://wayhome25.github.io/etc/2017/04/24/jupyter-notebook/
