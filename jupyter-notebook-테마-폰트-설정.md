@@ -1,3 +1,5 @@
+https://pinkwink.kr/1120
+
 > 테마 적용   
 jt -t chesterish -f roboto -fs 12 -cellw 90% -lineh 170 -T -ofs 11
 
