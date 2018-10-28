@@ -1,12 +1,3 @@
-
-Anaconda  설치
-
-conda create -n TF9 python=3.5  
-activate TF9 : 실행한다   
-
-python -m pip install --upgrade pip   
-conda install -c conda-forge tensorflow : 얘로 하면 에러 안난다.   
-conda install -c conda-forge keras 
 conda install -c conda-forge konlpy  
 
 > ㅁ KoNLPy 설치하기   
@@ -22,6 +13,21 @@ https://www.lfd.uci.edu/~gohlke/pythonlibs/#jpype
 pip install JPype1-0.6.3-cp35-cp35m-win_amd64.whl    
 
 pip install konlpy    
+
+pip uninstall konlpy    
+http://redcarrot.tistory.com/213
+
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
+Anaconda  설치
+
+conda create -n TF9 python=3.5  
+activate TF9 : 실행한다   
+
+python -m pip install --upgrade pip   
+conda install -c conda-forge tensorflow : 얘로 하면 에러 안난다.   
+conda install -c conda-forge keras 
+
 
 pip install numpy  #새로 까니 되더라
 pip install BeautifulSoup
@@ -78,3 +84,6 @@ pip install pygame
 
 pip install customized_konlpy
 
+konlpy jvmpath
+
+같은 문제가 발생했었는데, python terminal에서는 해결되었으나, jupyter ( ipython notebook ) 에서는 해결되지 않았습니다. (konlpy버전은 0.4.4입니다.) 제 생각에 ipython notebook IDE자체가 어떤 이유로인해 jvm의 path를 잘 받아오지 못해서 생기는 문제인것 같습니다. 약간 무식한 방법이지만, 저는 konlpy 패키지의 jvm.py 파일에서 jvmpath의 기본값을 최신 jdk 폴더로 바꾸어서 해결하였습니다. 혹시나 비슷한 문제를 겪었는데 jupyter 사용자 분들께서 참고하시면 좋을것 같습니다.
