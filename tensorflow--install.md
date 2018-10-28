@@ -14,6 +14,7 @@ https://konlpy-ko.readthedocs.io/ko/v0.4.3/install/#id2
 
 > Unofficial Windows Binaries for Python Extension Packages   
 https://www.lfd.uci.edu/~gohlke/pythonlibs/#jpype   
+
 pip install JPype1-0.6.3-cp35-cp35m-win_amd64.whl    
 
 pip install konlpy    
@@ -32,11 +33,11 @@ https://www.jetbrains.com/pycharm/download/#section=windows
 ㅇ윈도우 라이버러리 설치
 http://pythonkim.tistory.com/m/78
 
-pip install newspaper <-- 이건 안된다.
+pip install newspaper   <-- 이건 안된다.
 pip install newspaper3k
 
-BeautifulSoup
 pip install BeautifulSoup4
+pip install BeautifulSoup  XXX <-- 이건 안된다.
 
 pip install  keras
 pip install sklearn
