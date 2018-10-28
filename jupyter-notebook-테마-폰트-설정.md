@@ -1,5 +1,4 @@
-Jupyter Notebook Themes
-제공자: dobestan
+https://github.com/Atcold/stylish-Dark-Themes/blob/master/jupyter-notebook.md
 
 > 테마 적용 
 jt -fs 12  -ofs 11   
@@ -79,3 +78,5 @@ jupyter notebook font in windows anaconda
 
 별로 좋지 않다
 https://wayhome25.github.io/etc/2017/04/24/jupyter-notebook/
+
+ 
