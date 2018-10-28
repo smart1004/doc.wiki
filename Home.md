@@ -1,5 +1,9 @@
 Welcome to the doc wiki!
 
+Best 참고 소스코드 위치   
+>>  lstm, 텐스플로우   
+https://github.com/smart1004/doc1/wiki/Best-%EC%B0%B8%EA%B3%A0-%EC%86%8C%EC%8A%A4%EC%BD%94%EB%93%9C-%EC%9C%84%EC%B9%98
+
 ㅁ jupyter-notebook  
 https://github.com/smart1004/doc/wiki/jupyter-notebook-%EB%8B%A8%EC%B6%95%ED%82%A4    
 
