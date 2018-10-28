@@ -1,3 +1,10 @@
+> 테마 적용   
+jt -t chesterish -f roboto -fs 12 -cellw 90% -lineh 170 -T -ofs 11
+
+https://github.com/dunovank/jupyter-themes
+@@@@@@@@@
+
+
 https://opentutorials.org/module/2957/17787
 
 https://github.com/dunovank/jupyter-themes
@@ -10,8 +17,6 @@ pip install jupyterthemes
 > 테마 리스트 보기   
 jt -l (소문자 L)   
 
-> 테마 적용   
-jt -t chesterish -f roboto -fs 12 -cellw 90% -lineh 170 -T 
 
 jt -t chesterish -f roboto -fs 12 -tf roboto -tfs 12 -nf ptsans -nfs 13 -cellw 90% -lineh 170
 
