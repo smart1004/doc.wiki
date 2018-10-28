@@ -76,3 +76,5 @@ pip install pylint
 
 pip install pygame
 
+pip install customized_konlpy
+
