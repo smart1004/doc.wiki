@@ -1,7 +1,16 @@
 https://pinkwink.kr/1120
 
-> 테마 적용   
+> 테마 적용 
+jt -r
+jt -cellw 980 -fs 12  
+
+
+jt -t chesterish -cellw 980   
 jt -t chesterish -f roboto -fs 12 -cellw 90% -lineh 170 -T -ofs 11
+
+
+jt -t grade3 -fs 12 -tfs 12 -nfs 11 -ofs 12 -cellw 980 -T -f hack -N
+
 
 https://github.com/dunovank/jupyter-themes
 @@@@@@@@@
