@@ -1,5 +1,7 @@
 https://opentutorials.org/module/2957/17787
 
+https://github.com/dunovank/jupyter-themes
+
 주피터가 설치된 상태에서 ( 가상환경이면 가상환경 activate 시킨 후에,)
 명령창에
 pip install jupyterthemes
@@ -9,7 +11,16 @@ pip install jupyterthemes
 jt -l (소문자 L)   
 
 > 테마 적용   
-jt -t chesterish   
+jt -t chesterish -f roboto -fs 12 -cellw 90% -lineh 170 -T 
+jt -t chesterish -f roboto -fs 12 -tf roboto -tfs 12 -nf ptsans -nfs 13 -cellw 90% -lineh 170
+
+
+
+jt -t chesterish -f roboto -fs 12 -tf roboto -tfs 12 -nf ptsans -nfs 13
+
+
+
+
 
 -t 옵션을 주면 chesterish 라는 테마로 바뀝니다. 바로 안바뀔경우, 브라우저를 새로고침 하거나, 처음 설치시에는 주피터 한번 종료 해주시면 됩니다. 
 
