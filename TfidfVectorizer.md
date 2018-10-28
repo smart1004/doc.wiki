@@ -47,12 +47,16 @@ X = v.fit_transform(D)
 X
 array([[1., 2., 0.],
        [0., 3., 1.]])
+
+
 In [2]:
 v.feature_names_
 ['A', 'B', 'C']
 In [3]:
 v.transform({'C': 4, 'D': 3})
 array([[0., 0., 4.]])
+
+@@
 CountVectorizer¶
 CountVectorizer는 다음과 같은 세가지 작업을 수행한다.
 
@@ -94,6 +98,7 @@ array([[0, 1, 1, 1, 0, 0, 0, 1, 0, 1],
        [1, 0, 0, 0, 0, 1, 0, 1, 1, 0],
        [0, 1, 1, 1, 0, 0, 0, 1, 0, 1],
        [0, 1, 0, 0, 1, 0, 0, 1, 0, 0]])
+
 CountVectorizer는 이러한 작업을 하기 위한 다음과 같은 인수를 가질 수 있다.
 
 stop_words : 문자열 {‘english’}, 리스트 또는 None (디폴트)
