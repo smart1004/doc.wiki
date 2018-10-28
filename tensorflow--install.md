@@ -9,7 +9,11 @@ conda install -c conda-forge tensorflow : 얘로 하면 에러 안난다.
 conda install -c conda-forge keras 
 conda install -c conda-forge konlpy  
 
-ㅁ KoNLPy 설치하기   
+> ㅁ KoNLPy 설치하기   
+JAVA_HOME
+Path >> %JAVA_HOME%\bin;
+https://zetawiki.com/wiki/%EC%9C%88%EB%8F%84%EC%9A%B0_JAVA_HOME_%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98_%EC%84%A4%EC%A0%95
+
 https://konlpy-ko.readthedocs.io/ko/v0.4.3/install/#id2
 
 > Unofficial Windows Binaries for Python Extension Packages   
