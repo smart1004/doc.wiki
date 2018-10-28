@@ -5,13 +5,26 @@ https://opentutorials.org/module/2957/17787
 pip install jupyterthemes
 라고 입력하면 설치가 완료 됩니다.
 
-> 테마 리스트 보기
-jt -l (소문자 L)
+> 테마 리스트 보기   
+jt -l (소문자 L)   
 
-> 테마 적용
+> 테마 적용   
+jt -t chesterish   
+
+-t 옵션을 주면 chesterish 라는 테마로 바뀝니다. 바로 안바뀔경우, 브라우저를 새로고침 하거나, 처음 설치시에는 주피터 한번 종료 해주시면 됩니다. 
+
+ chesterish : 검정 ***  집노트북 설정
+   grade3     하얀 *
+   gruvboxd : 검정. 별로다.
+   gruvboxl : 좋다 ***
+   monokai  : 검정. 별로다.
+   oceans16    좋다 ****
+   onedork      좋다 ****
+   solarizedd   ***
+   solarizedl    하얀 *
+
+
 jt -t chesterish
-
--t 옵션을 주면 chesterish 라는 테마로 바뀝니다. 바로 안바뀔경우, 브라우저를 새로고침 하거나, 처음 설치시에는 주피터 한번 종료 해주시면 됩니다.
 
 @@@@
 
