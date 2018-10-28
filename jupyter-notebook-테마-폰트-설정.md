@@ -1,3 +1,6 @@
+Jupyter Notebook Themes
+제공자: dobestan
+
 > 테마 적용 
 jt -fs 12  -ofs 11   
 
