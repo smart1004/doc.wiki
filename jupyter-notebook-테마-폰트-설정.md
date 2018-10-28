@@ -1,6 +1,9 @@
-https://github.com/Atcold/stylish-Dark-Themes/blob/master/jupyter-notebook.md
+https://github.com/dunovank/jupyter-themes
+jupyter notebook themes
 
 > 테마 적용 
+jt -t oceans16 -fs 12  -ofs 11 -cellw 99% -T -f hack   
+
 jt -fs 12  -ofs 11   
 
 jt -fs 12 -tfs 12 -nfs 11 -ofs 12 -cellw 980 -T -f hack -N   
@@ -20,7 +23,7 @@ jt -t chesterish -f roboto -fs 12 -cellw 90% -lineh 170 -T -ofs 11
 jt -t grade3 -fs 12 -tfs 12 -nfs 11 -ofs 12 -cellw 980 -T -f hack -N
 
 
-https://github.com/dunovank/jupyter-themes
+
 @@@@@@@@@
 
 
@@ -80,3 +83,6 @@ jupyter notebook font in windows anaconda
 https://wayhome25.github.io/etc/2017/04/24/jupyter-notebook/
 
  
+
+ㅇ 자료 많음
+https://github.com/Atcold/stylish-Dark-Themes/blob/master/jupyter-notebook.md
