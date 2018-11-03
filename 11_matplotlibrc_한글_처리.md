@@ -1,3 +1,18 @@
+[ruser01@workbench_p /]$ cd /home/common/anaconda3/lib/python3.5/site-packages/matplotlib/mpl-data/
+[ruser01@workbench_p mpl-data]$ ls
+fonts  images  matplotlibrc  sample_data  stylelib
+
+vim matplotlibrc
+font.family         : NanumGothic  # kyung_ook modyfied. for solving korean  font error.  18.11.03
+#font.style          : normal
+
+# minus 깨짐 해결
+axes.unicode_minus  : False    # use unicode for the minus symbol    ### kyung_ook modyfied. for solving minus font error.  18.11.03
+
+
+
+
+
 파이썬에서 한글
 
 http://egloos.zum.com/timebird/v/7309990
@@ -17,16 +32,33 @@ Type "copyright", "credits" or "license()" for more information.
 >>> quit()
 
 3. 이 파일을 메모장으로 연다. 
-
 C:\> notepad C:\Users\Administrator\Anaconda3\Lib\site-packages\matplotlib\mpl-data\matplotlibrc
 
-4. font.family 부분을 '맑은 고딕(영문으로 Malgun Gothic)'으로 설정한다. 
+# 윈도우
+matplotlib.matplotlib_fname()
+#  '/home/common/anaconda3/lib/python3.5/site-packages/matplotlib/mpl-data/matplotlibrc'
+
+matplotlibrc 파일을 수정한다.
+
+4. font.family 부분을 '나눔 고딕(영문으로 NanumGothic)'으로 설정한다. 
 
 #font.family         : sans-serif
-font.family         : Malgun Gothic
+font.family         : NanumGothic
 #font.style          : normal
+
+# minus 깨짐 해결
+axes.unicode_minus  : False    # use unicode for the minus symbol  
+
+
+
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 또는 RC파일을 수정하지 않고 소스코드차원에서 다음과 같이 할 수도 있다.
+
+
 from matplotlib import font_manager, rc
 ...
 font_name = font_manager.FontProperties(fname="c:/Windows/Fonts/malgun.ttf").get_name()
 rc('font', family=font_name)
+
+
+
