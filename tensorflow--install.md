@@ -87,3 +87,7 @@ pip install customized_konlpy
 konlpy jvmpath
 
 같은 문제가 발생했었는데, python terminal에서는 해결되었으나, jupyter ( ipython notebook ) 에서는 해결되지 않았습니다. (konlpy버전은 0.4.4입니다.) 제 생각에 ipython notebook IDE자체가 어떤 이유로인해 jvm의 path를 잘 받아오지 못해서 생기는 문제인것 같습니다. 약간 무식한 방법이지만, 저는 konlpy 패키지의 jvm.py 파일에서 jvmpath의 기본값을 최신 jdk 폴더로 바꾸어서 해결하였습니다. 혹시나 비슷한 문제를 겪었는데 jupyter 사용자 분들께서 참고하시면 좋을것 같습니다.
+
+
+@@ 중요하다
+NumPy, a fundamental package needed for scientific computing with Python.
