@@ -1,0 +1,1 @@
+https://wayhome25.github.io/python/2017/02/26/py-12-exception/
