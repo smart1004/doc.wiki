@@ -91,3 +91,4 @@ konlpy jvmpath
 
 @@ 중요하다
 NumPy, a fundamental package needed for scientific computing with Python.
+pip install xgboost
