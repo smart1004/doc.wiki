@@ -1,10 +1,12 @@
 https://github.com/dunovank/jupyter-themes
 jupyter notebook themes
 
-> 테마 적용 
+> 테마 적용     
+
 jt -r  : 디폴트로 설정
 
 jt -t oceans16 -fs 12  -ofs 11 -cellw 99% -T -f hack   
+
 
 jt -fs 12  -ofs 11   
 
