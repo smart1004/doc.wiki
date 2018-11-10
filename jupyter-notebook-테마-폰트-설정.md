@@ -5,6 +5,10 @@ jupyter notebook themes
 
 jt -r  : 디폴트로 설정
 
+jt -N -T   
+Name & Logo Visible -N
+Toolbar Visible	-T
+
 jt -t oceans16 -fs 12  -ofs 11 -cellw 99% -T -f hack   
 
 
