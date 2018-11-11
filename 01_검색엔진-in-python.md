@@ -1,7 +1,10 @@
 구글에서 "장고(Django) 프로젝트 검색기능 구현하기" 으로 검색하면 좋은 자료가 나온다
 full text search in python
 
-https://www.slideshare.net/ssuserb92f8d/what-is-the-best-full-text-search-engine-for-python
+postgress sql fts   
+https://www.compose.com/articles/mastering-postgresql-tools-full-text-search-and-phrase-search/   
+
+https://www.slideshare.net/ssuserb92f8d/what-is-the-best-full-text-search-engine-for-python   
 
 whoosh in python
 
