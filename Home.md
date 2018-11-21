@@ -1,4 +1,5 @@
-Welcome to the doc wiki!
+Welcome to the doc wiki!   
+https://github.com/ml1004/edu/wiki   
 
 matplotlib   
 https://medium.com/@peteryun/python-matplotlib-%EA%B8%B0%EB%B3%B8-6e23e5fd2f16   
