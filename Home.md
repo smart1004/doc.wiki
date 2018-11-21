@@ -44,4 +44,5 @@ https://github.com/smart1004/learn_src/wiki/tensorflow_install
 
 한국통신학회 kics
  
-
+파이썬-머신러닝   
+https://tensorflow.blog/%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/
