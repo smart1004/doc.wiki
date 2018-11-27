@@ -1,4 +1,5 @@
-https://aldente0630.github.io/data-science/2018/06/29/highly-efficient-gbdt.html   
+https://aldente0630.github.io/data-science/2018/06/29/highly-efficient-gbdt.html 
+> 한글판  
 
 https://www.slideshare.net/freepsw/boosting-bagging-vs-boosting   
 
