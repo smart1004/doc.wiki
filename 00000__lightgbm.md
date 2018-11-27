@@ -11,6 +11,7 @@ A fast, distributed, high performance gradient boosting (GBDT, GBRT, GBM or MART
 
 https://lightgbm.readthedocs.io/en/latest/Python-Intro.html    
 
-
+02 LightGBM - 토닥토닥 파이썬 - WikiDocs      
+https://wikidocs.net/21591
 
 
