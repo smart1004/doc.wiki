@@ -1,0 +1,6 @@
+https://aldente0630.github.io/data-science/2018/06/29/highly-efficient-gbdt.html   
+
+https://www.slideshare.net/freepsw/boosting-bagging-vs-boosting   
+
+A fast, distributed, high performance gradient boosting (GBDT, GBRT, GBM or MART) 
+
