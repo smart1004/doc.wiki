@@ -1,9 +1,10 @@
 opencv rectangle detection
 ****
-https://pysource.com/2018/09/25/simple-shape-detection-opencv-with-python-3/    
+https://pysource.com/2018/03/07/lines-detection-with-hough-transform-opencv-3-4-with-python-3-tutorial-21/    
 
-https://pysource.com/2018/03/07/lines-detection-with-hough-transform-opencv-3-4-with-python-3-tutorial-21/     
+https://pysource.com/2018/09/25/simple-shape-detection-opencv-with-python-3/      
 
+ 
 
 http://blog.naver.com/PostView.nhn?blogId=samsjang&logNo=220498694383&parentCategoryNo=&categoryNo=66&viewDate=&isShowPopularPosts=false&from=postView
 
