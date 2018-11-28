@@ -4,8 +4,10 @@ https://pysource.com/2018/03/07/lines-detection-with-hough-transform-opencv-3-4-
 
 https://pysource.com/2018/09/25/simple-shape-detection-opencv-with-python-3/      
 
- 
+https://medium.com/coinmonks/a-box-detection-algorithm-for-any-image-containing-boxes-756c15d7ed26    
 
+
+-----
 http://blog.naver.com/PostView.nhn?blogId=samsjang&logNo=220498694383&parentCategoryNo=&categoryNo=66&viewDate=&isShowPopularPosts=false&from=postView
 
 
