@@ -1,7 +1,16 @@
 opencv rectangle detection
+****
+https://pysource.com/2018/09/25/simple-shape-detection-opencv-with-python-3/    
+
+ 
+
 
 http://blog.naver.com/PostView.nhn?blogId=samsjang&logNo=220498694383&parentCategoryNo=&categoryNo=66&viewDate=&isShowPopularPosts=false&from=postView
 
+
+
+
+----
 
 http://poorman.tistory.com/184
 
