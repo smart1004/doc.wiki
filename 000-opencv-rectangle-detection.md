@@ -1,2 +1,14 @@
 opencv rectangle detection
+
+http://blog.naver.com/PostView.nhn?blogId=samsjang&logNo=220498694383&parentCategoryNo=&categoryNo=66&viewDate=&isShowPopularPosts=false&from=postView
+
+
 http://poorman.tistory.com/184
+
+
+https://www.quora.com/How-I-detect-rectangle-using-OpenCV
+
+
+pip install OpenCV-Python    
+
+https://nicewoong.github.io/development/2018/01/04/setting-opencv-dev/   
