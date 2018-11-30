@@ -23,6 +23,7 @@ http://poorman.tistory.com/184
 https://www.quora.com/How-I-detect-rectangle-using-OpenCV
 
 
-pip install OpenCV-Python    
-
+pip install OpenCV-Python       
+(TF9) C:\home\pd255922>pip install  scikit-image   
+ 
 https://nicewoong.github.io/development/2018/01/04/setting-opencv-dev/   
