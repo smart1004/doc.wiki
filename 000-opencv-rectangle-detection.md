@@ -1,7 +1,7 @@
 opencv rectangle detection
 ****
-# https://medium.com/coinmonks/a-box-detection-algorithm-for-any-image-containing-boxes-756c15d7ed26
-# https://github.com/KananVyas/BoxDetection
+https://medium.com/coinmonks/a-box-detection-algorithm-for-any-image-containing-boxes-756c15d7ed26   
+https://github.com/KananVyas/BoxDetection   
 
 https://pysource.com/2018/03/07/lines-detection-with-hough-transform-opencv-3-4-with-python-3-tutorial-21/    
 
