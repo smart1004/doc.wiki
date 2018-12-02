@@ -1,3 +1,9 @@
+detection-specific-color blue   
+https://www.geeksforgeeks.org/detection-specific-colorblue-using-opencv-python/   
+
+
+morphologyEx  형태학
+
 ㅇ한글   
 https://blog.naver.com/tommybee/221380471945   
 
