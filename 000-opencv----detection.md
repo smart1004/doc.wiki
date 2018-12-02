@@ -1,7 +1,7 @@
 ****한글이다~~~    
 https://opencv-python.readthedocs.io/en/latest/doc/08.imageProcessing/imageProcessing.html
 
-
+https://www.pyimagesearch.com/2014/08/04/opencv-python-color-detection/    
 
 https://stackoverflow.com/questions/47483951/how-to-define-a-threshold-value-to-detect-only-green-colour-objects-in-an-image
 
