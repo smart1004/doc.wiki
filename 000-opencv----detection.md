@@ -1,5 +1,8 @@
 ****한글이다~~~    
-https://opencv-python.readthedocs.io/en/latest/doc/08.imageProcessing/imageProcessing.html
+https://opencv-python.readthedocs.io/en/latest/doc/08.imageProcessing/imageProcessing.html   
+hsv-color-space   
+https://opencv-python.readthedocs.io/en/latest/doc/08.imageProcessing/imageProcessing.html#hsv-color-space   
+
 
 https://www.pyimagesearch.com/2016/02/15/determining-object-color-with-opencv/   
 
