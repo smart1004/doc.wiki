@@ -1,7 +1,12 @@
-https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_table_of_contents_imgproc/py_table_of_contents_imgproc.html
-
 ****한글이다~~~    
 https://opencv-python.readthedocs.io/en/latest/doc/08.imageProcessing/imageProcessing.html
+
+
+
+https://stackoverflow.com/questions/47483951/how-to-define-a-threshold-value-to-detect-only-green-colour-objects-in-an-image
+
+
+https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_table_of_contents_imgproc/py_table_of_contents_imgproc.html
 
 
 
