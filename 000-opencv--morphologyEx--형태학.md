@@ -7,6 +7,9 @@ cv2.morphologyEx
 contour (사물의) 윤곽   
 https://blog.naver.com/tommybee/221327391599   
 
+detect-red-circles   
+https://solarianprogrammer.com/2015/05/08/detect-red-circles-image-using-opencv/   
+
 color-detection
 https://www.pyimagesearch.com/2014/08/04/opencv-python-color-detection/   
 
