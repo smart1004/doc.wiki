@@ -1,7 +1,10 @@
-opencv rectangle detection
+rectangle detection opencv Python
 
 한글이다. 
 https://m.blog.naver.com/samsjang/220505815055   
+
+****
+https://www.pyimagesearch.com/2014/11/24/detecting-barcodes-images-python-opencv/    
 
 ****
 https://medium.com/coinmonks/a-box-detection-algorithm-for-any-image-containing-boxes-756c15d7ed26   
