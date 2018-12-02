@@ -1,4 +1,8 @@
 opencv rectangle detection
+
+한글이다. 
+https://m.blog.naver.com/samsjang/220505815055   
+
 ****
 https://medium.com/coinmonks/a-box-detection-algorithm-for-any-image-containing-boxes-756c15d7ed26   
 https://github.com/KananVyas/BoxDetection   
