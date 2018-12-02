@@ -7,6 +7,7 @@ cv2.morphologyEx
 contour (사물의) 윤곽   
 https://blog.naver.com/tommybee/221327391599   
 
-
+color-detection
+https://www.pyimagesearch.com/2014/08/04/opencv-python-color-detection/   
 
 https://blog.naver.com/tommybee/221173056260   
