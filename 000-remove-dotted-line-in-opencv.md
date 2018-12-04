@@ -1,3 +1,5 @@
+***  한글
+https://076923.github.io/posts/Python-opencv-14/
 
 https://stackoverflow.com/questions/33949831/whats-the-way-to-remove-all-lines-and-borders-in-imagekeep-texts-programmatic
 
