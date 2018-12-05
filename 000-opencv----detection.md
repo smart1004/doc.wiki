@@ -1,6 +1,11 @@
 ****한글이다~~~    
 https://opencv-python.readthedocs.io/en/latest/doc/08.imageProcessing/imageProcessing.html   
-hsv-color-space   
+
+****    
+http://www.robindavid.fr/opencv-tutorial/chapter5-line-edge-and-contours-detection.html   
+ 
+hsv-color-space      
+
 https://opencv-python.readthedocs.io/en/latest/doc/08.imageProcessing/imageProcessing.html#hsv-color-space   
 
 
