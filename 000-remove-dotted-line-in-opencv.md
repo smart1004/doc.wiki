@@ -9,6 +9,10 @@ Laplacian 1. Laplace operator.  2. (수학) 라플라시안: 라플라스 연산
 ***  한글    ★★★★
 https://076923.github.io/posts/Python-opencv-14/
 
+
+https://www.geeksforgeeks.org/line-detection-python-opencv-houghline-method/    
+
+
 how-to-connect-broken-lines-in-a-binary-image-using-python-opencv   
 https://stackoverflow.com/questions/43859750/how-to-connect-broken-lines-in-a-binary-image-using-python-opencv   
 
