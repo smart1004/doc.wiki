@@ -1,6 +1,4 @@
-
 https://stackoverflow.com/questions/29200472/opencv-detect-dotted-lines
-
 
 Canny Edge Detection  은 가장 인기 있는 에지 찾기 알고리즘 중 하나입니다   
 cv2.Canny() 함수는 여태 설명했던 Canny Edge Detection 알고리즘   
@@ -10,6 +8,9 @@ Laplacian 1. Laplace operator.  2. (수학) 라플라시안: 라플라스 연산
 
 ***  한글    ★★★★
 https://076923.github.io/posts/Python-opencv-14/
+
+how-to-connect-broken-lines-in-a-binary-image-using-python-opencv   
+https://stackoverflow.com/questions/43859750/how-to-connect-broken-lines-in-a-binary-image-using-python-opencv   
 
 https://stackoverflow.com/questions/33949831/whats-the-way-to-remove-all-lines-and-borders-in-imagekeep-texts-programmatic
 
