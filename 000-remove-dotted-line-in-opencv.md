@@ -1,3 +1,7 @@
+
+https://stackoverflow.com/questions/29200472/opencv-detect-dotted-lines
+
+
 Canny Edge Detection  은 가장 인기 있는 에지 찾기 알고리즘 중 하나입니다   
 cv2.Canny() 함수는 여태 설명했던 Canny Edge Detection 알고리즘   
 Aperture   (격식) (작은) 구멍, (전문 용어) (카메라의) 조리개   
