@@ -1,6 +1,9 @@
 Welcome to the doc wiki!   
 https://github.com/ml1004/edu/wiki   
 
+* parameter-tuning
+https://github.com/smart1004/doc/wiki/0-0-parameter-tuning
+
 * tensorflow_install
 https://github.com/smart1004/learn_src/wiki/tensorflow_install
 
