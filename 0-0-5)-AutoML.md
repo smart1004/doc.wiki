@@ -3,6 +3,12 @@ https://statkclee.github.io/model/model-h2o-automl.html
 
 https://ray.readthedocs.io/en/latest/tune.html#
 
+누구나 할 수 있는 머신러닝" 6가지 AML 프로젝트
+
+원문보기: 
+* "누구나 할 수 있는 머신러닝" 6가지 AML 프로젝트   
+http://www.itworld.co.kr/news/106530
+
 
 * 5) AutoML   
 https://tv.naver.com/v/4627887
