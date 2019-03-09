@@ -43,4 +43,6 @@ https://www.youtube.com/watch?v=t-76TVYsYeI
 
 * h2o-tutorials  
 https://github.com/h2oai/h2o-tutorials  
+
+* What's new with H2O Driverless AI?  
 https://www.youtube.com/watch?v=FI8qj7xcI8M   
