@@ -1,3 +1,5 @@
+* h2o AutoML 머신러닝   
+https://statkclee.github.io/model/model-h2o-automl.html
 
 https://ray.readthedocs.io/en/latest/tune.html#
 
