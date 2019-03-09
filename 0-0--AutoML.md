@@ -37,3 +37,6 @@ https://blog.naver.com/medosam/221396606780
 https://www.youtube.com/watch?v=yjqmVHA2cFM  
 * Getting started with H2O on Python  
 https://www.youtube.com/watch?v=OYJYl8egLQs  
+
+* Scalable Automatic Machine Learning with H2O  
+https://www.youtube.com/watch?v=t-76TVYsYeI
