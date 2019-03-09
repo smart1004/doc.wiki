@@ -40,3 +40,6 @@ https://www.youtube.com/watch?v=OYJYl8egLQs
 
 * Scalable Automatic Machine Learning with H2O  
 https://www.youtube.com/watch?v=t-76TVYsYeI
+
+* h2o-tutorials  
+https://github.com/h2oai/h2o-tutorials  
