@@ -11,3 +11,6 @@ https://d2.naver.com/news/2657726
 
 The Past, Present, and Future of Automated Machine Learning | SciPy 2018 | Randal Olson
 https://www.youtube.com/watch?v=QrJlj0VCHys
+
+* Intro to AutoML + Hands-on Lab - Erin LeDell, Machine Learning Scientist, H2O.ai   
+https://www.youtube.com/watch?v=42Oo8TOl85I
