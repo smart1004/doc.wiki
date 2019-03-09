@@ -27,3 +27,5 @@ https://www.youtube.com/watch?v=42Oo8TOl85I
 
 * 머신 러닝을 마스터하는데 필요한 13가지 프레임워크  
 https://blog.naver.com/jkwonl2/221117801521
+* 머신러닝과 예측 알고리즘에 '안성맞춤' 데이터 과학 툴 10선  
+https://blog.naver.com/kitepc/221326005661
