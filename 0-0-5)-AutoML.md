@@ -24,3 +24,6 @@ https://www.youtube.com/watch?v=QrJlj0VCHys
 
 * Intro to AutoML + Hands-on Lab - Erin LeDell, Machine Learning Scientist, H2O.ai   
 https://www.youtube.com/watch?v=42Oo8TOl85I
+
+* 머신 러닝을 마스터하는데 필요한 13가지 프레임워크  
+https://blog.naver.com/jkwonl2/221117801521
