@@ -29,3 +29,6 @@ https://www.youtube.com/watch?v=42Oo8TOl85I
 https://blog.naver.com/jkwonl2/221117801521
 * 머신러닝과 예측 알고리즘에 '안성맞춤' 데이터 과학 툴 10선  
 https://blog.naver.com/kitepc/221326005661
+
+* H2O.ai, 전 세계 대학의 학생 및 교수 대상... AI 가속화 위한 무료 아카데믹 프로그램  
+https://blog.naver.com/medosam/221396606780
