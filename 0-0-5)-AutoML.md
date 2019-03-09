@@ -1,5 +1,6 @@
 * [윤과장의 IT노트] H2O.ai DriverlessAI_반정형 데이터로 예측모델 만들기!   
-https://www.youtube.com/watch?v=Lr6lWtFojYs
+https://www.youtube.com/watch?v=Lr6lWtFojYs  
+https://www.youtube.com/watch?v=dPaI1z881pY  
 
 * h2o AutoML 머신러닝   
 https://statkclee.github.io/model/model-h2o-automl.html
