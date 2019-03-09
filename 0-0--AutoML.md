@@ -33,5 +33,7 @@ https://blog.naver.com/kitepc/221326005661
 * H2O.ai, 전 세계 대학의 학생 및 교수 대상... AI 가속화 위한 무료 아카데믹 프로그램  
 https://blog.naver.com/medosam/221396606780
 
+* Jo-fai Chow - Introduction to Machine Learning with H2O and Python   
+https://www.youtube.com/watch?v=yjqmVHA2cFM  
 * Getting started with H2O on Python  
-https://www.youtube.com/watch?v=OYJYl8egLQs
+https://www.youtube.com/watch?v=OYJYl8egLQs  
