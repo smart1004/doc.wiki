@@ -1,3 +1,12 @@
+keras gridsearch
+automl
+
+네트워크, 실행함수, 최적화함수, 학습감소율 등의 파라미터를 자동으로 찾는다
+☞
+
+* gridsearchcv-with-keras  
+https://www.kaggle.com/shujunge/gridsearchcv-with-keras
+
 * ray  
 https://ray.readthedocs.io/en/latest/tune.html#  
 
