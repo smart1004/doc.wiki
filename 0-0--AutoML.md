@@ -1,3 +1,6 @@
+* ray  
+https://ray.readthedocs.io/en/latest/tune.html#  
+
 * [윤과장의 IT노트] H2O.ai DriverlessAI_반정형 데이터로 예측모델 만들기!   
 https://www.youtube.com/watch?v=Lr6lWtFojYs  
 https://www.youtube.com/watch?v=dPaI1z881pY  
@@ -5,17 +8,15 @@ https://www.youtube.com/watch?v=dPaI1z881pY
 * h2o AutoML 머신러닝   
 https://statkclee.github.io/model/model-h2o-automl.html
 
-https://ray.readthedocs.io/en/latest/tune.html#
-
  
 * "누구나 할 수 있는 머신러닝" 6가지 AML 프로젝트   
 http://www.itworld.co.kr/news/106530
 
 
-* 5) AutoML   
+* AutoML - 네이버   
 https://tv.naver.com/v/4627887
 
-* ICML 2018 세션 리뷰   
+* ICML 2018 세션 리뷰   - 네이버  
 https://d2.naver.com/news/2657726
 
 
