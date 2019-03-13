@@ -1,6 +1,9 @@
 keras gridsearch
 automl
 
+* hyperparameter-optimization-with-keras  
+https://towardsdatascience.com/hyperparameter-optimization-with-keras-b82e6364ca53
+
 네트워크, 실행함수, 최적화함수, 학습감소율 등의 파라미터를 자동으로 찾는다
 ☞
 
