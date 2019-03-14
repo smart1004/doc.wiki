@@ -1,4 +1,7 @@
 Welcome to the doc wiki!   
+* ml-sparklyr  
+https://github.com/smart1004/doc/wiki/0-0--ml-sparklyr
+
 * mingw--gcc  
 https://github.com/smart1004/doc/wiki/0-0-a-mingw--gcc
 
