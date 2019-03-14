@@ -1,4 +1,6 @@
 Welcome to the doc wiki!   
+* mingw--gcc  
+https://github.com/smart1004/doc/wiki/0-0-a-mingw--gcc
 
 * NSML Documentation   
 https://n-clair.github.io/vision-docs/_build/html/ko_KR/index.html
