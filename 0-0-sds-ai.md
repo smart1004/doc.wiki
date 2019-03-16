@@ -7,3 +7,7 @@ https://www.youtube.com/watch?v=xRbGmEycWQw
 
 딥러닝계의 블루오션, Apache MXNet 공헌하기 - 윤석찬 (AWS 테크에반젤리스트) 오규삼 (삼성 SDS)  
 https://www.youtube.com/watch?v=Pqk3faeA0qA  
+
+Softwave 2017: Brightics AI 소개 [KOR]  
+https://www.youtube.com/watch?v=l3XSYGyijcE   
+ 
