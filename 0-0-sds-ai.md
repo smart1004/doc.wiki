@@ -1,4 +1,9 @@
 0 0 sds ai  
+
+
+제조에서 AI기반 빅데이터 분석(적용사례) - Brightics AI (미디어 설명회)  
+https://www.youtube.com/watch?v=VSheDrrilmw
+
 업종전문 AI기반 분석플랫폼 - Brightics AI (미디어 설명회)-연구소장  
 https://www.youtube.com/watch?v=4drf5si4OFU&t=293s  
 
