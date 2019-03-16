@@ -1,4 +1,4 @@
-0 0 sds ai
+0 0 sds ai  
 업종전문 AI기반 분석플랫폼 - Brightics AI (미디어 설명회)  
 https://www.youtube.com/watch?v=4drf5si4OFU&t=293s  
 
