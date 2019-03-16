@@ -1,5 +1,8 @@
 Welcome to the doc wiki!
-h2o spark
+딥러닝계의 블루오션, Apache MXNet 공헌하기 - 윤석찬 (AWS 테크에반젤리스트) 오규삼 (삼성 SDS)  
+https://www.youtube.com/watch?v=Pqk3faeA0qA  
+
+h2o spark  
 꿈틀대는 머신러닝 시장, 한국은 어디쯤 왔나  
 https://www.boannews.com/media/view.asp?idx=67442
 
