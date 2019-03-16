@@ -1,5 +1,5 @@
 0 0 sds ai  
-업종전문 AI기반 분석플랫폼 - Brightics AI (미디어 설명회)  
+업종전문 AI기반 분석플랫폼 - Brightics AI (미디어 설명회)-연구소장  
 https://www.youtube.com/watch?v=4drf5si4OFU&t=293s  
 
 딥러닝 기반 검사 지능화 사례 - 2018 Nexplant Conference  
