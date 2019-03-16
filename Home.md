@@ -1,4 +1,7 @@
-Welcome to the doc wiki!   
+Welcome to the doc wiki! 
+* H2O_Feature-Engineering  
+https://github.com/smart1004/doc/wiki/0-0-H2O_Feature-Engineering
+  
 * ml-sparklyr  
 https://github.com/smart1004/doc/wiki/0-0--ml-sparklyr
 
