@@ -11,3 +11,5 @@ https://www.youtube.com/watch?v=Pqk3faeA0qA
 Softwave 2017: Brightics AI 소개 [KOR]  
 https://www.youtube.com/watch?v=l3XSYGyijcE   
  
+인공지능은 이미 알고 있다! 설비 이상감지와 수명예측(사례) - Techtonic 2018 AI＆Analytics Track  
+https://www.youtube.com/watch?v=ItAMGE2vLvk  
