@@ -1,5 +1,7 @@
 Welcome to the doc wiki!
 h2o spark
+꿈틀대는 머신러닝 시장, 한국은 어디쯤 왔나  
+https://www.boannews.com/media/view.asp?idx=67442
 
 * ISV Showcase: End-to-end Machine Learning using H2O on Azure : Build 2018   
 https://blog.naver.com/kusung25/221489707427
