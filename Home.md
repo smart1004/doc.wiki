@@ -1,5 +1,8 @@
 Welcome to the doc wiki!
 
+* Robotic-Process-Automation  
+https://github.com/smart1004/doc/wiki/0-0-Robotic-Process-Automation
+
 https://github.com/smart1004/doc/wiki/0-0-sds-ai  
 
 h2o spark  
