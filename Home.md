@@ -1,4 +1,9 @@
 Welcome to the doc wiki!
+
+https://software.intel.com/en-us/articles/use-machine-learning-to-detect-defects-on-the-steel-surface
+
+
+
 * anomaly_detection  
 http://intothedata.com/02.scholar_category/anomaly_detection/
 
