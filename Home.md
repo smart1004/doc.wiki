@@ -1,4 +1,6 @@
 Welcome to the doc wiki!
+* anomaly_detection  
+http://intothedata.com/02.scholar_category/anomaly_detection/
 
 http://alb-was-1161251887.ap-northeast-2.elb.amazonaws.com:9090/M00/M00S22/login.mvc
 
