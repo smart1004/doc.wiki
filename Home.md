@@ -1,4 +1,5 @@
 Welcome to the doc wiki!
+https://github.com/rplawate/steel_plate  
 
 https://software.intel.com/en-us/articles/use-machine-learning-to-detect-defects-on-the-steel-surface
 
