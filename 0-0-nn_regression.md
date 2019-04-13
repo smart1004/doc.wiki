@@ -3,6 +3,10 @@ Neural Network Regression Normalizing
 Scikit-Learn의 전처리 기능  
 https://datascienceschool.net/view-notebook/f43be7d6515b48c0beb909826993c856/  
 
+
+https://github.com/corazzon/KaggleStruggle/blob/master/bike-sharing-demand/bike-sharing-demand-ensemble-model.ipynb  
+
+
 Neural-Network 적용 전에 Input data를 Normalize 해야 하는 이유 ...
 https://goodtogreate.tistory.com/entry/Neural-Network-%EC%A0%81%EC%9A%A9-%EC%A0%84%EC%97%90-Input-data%EB%A5%BC-Normalize-%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0   
 
