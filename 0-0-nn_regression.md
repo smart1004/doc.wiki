@@ -1,3 +1,5 @@
+https://www.kaggle.com/rohitjain2086/house-price-prediction-using-ml-techniques-h2o-ai
+
 Neural Network Regression Normalizing
 
 Scikit-Learn의 전처리 기능  
