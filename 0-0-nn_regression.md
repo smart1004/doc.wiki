@@ -1,4 +1,18 @@
+https://www.youtube.com/watch?v=PzdGGWtIoug
+
 https://www.youtube.com/watch?v=hXkZqGi5mB4
+
+Python Tutorial. Artificial Neural Network Regression
+
+Neural Network View of Linear Regression 1/2
+https://www.youtube.com/watch?v=8fdc_qEkLJc
+
+https://www.youtube.com/watch?v=L-Lsfu4ab74
+
+eural Network Fundamentals (Part3): Regression
+https://www.youtube.com/watch?v=wLQs5Kj17xY
+
+https://www.youtube.com/watch?v=113b7O3mabY
 
 
 Deep neural networks for regression problems
