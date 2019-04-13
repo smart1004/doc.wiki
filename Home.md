@@ -1,4 +1,7 @@
 Welcome to the doc wiki!
+* regression  
+https://github.com/smart1004/doc/wiki/0-0-nn_regression  
+
 * defect defects  Surface with  machine learning  
 https://software.intel.com/en-us/articles/use-machine-learning-to-detect-defects-on-the-steel-surface  
 https://jivp-eurasipjournals.springeropen.com/articles/10.1186/s13640-017-0197-y  
