@@ -1,4 +1,7 @@
 Welcome to the doc wiki!
+
+https://github.com/smart1004/doc/wiki/0-0-sales-forecast-lstm
+
 * regression  
 https://github.com/smart1004/doc/wiki/0-0-nn_regression  
 
