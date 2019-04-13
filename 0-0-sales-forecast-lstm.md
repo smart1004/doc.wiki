@@ -1,3 +1,6 @@
+https://www.kaggle.com/hugosjoberg/house-prices-prediction-using-keras/notebook
+
+
 https://www.kaggle.com/carmnejsu/sales-forecast-lstm-67-beginner-friendly
 
 
