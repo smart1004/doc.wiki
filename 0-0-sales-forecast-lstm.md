@@ -8,3 +8,6 @@ https://github.com/bielrv/Keras-Daily-Sales-Forecast/blob/master/main.py
 
 https://stackoverflow.com/questions/48760472/how-to-use-the-keras-model-to-forecast-for-future-dates-or-events
 
+
+
+https://www.kaggle.com/hugosjoberg/house-prices-prediction-using-keras
