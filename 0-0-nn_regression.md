@@ -1,3 +1,5 @@
+https://machinelearningmastery.com/how-to-improve-neural-network-stability-and-modeling-performance-with-data-scaling/
+
 https://www.youtube.com/watch?v=PzdGGWtIoug
 
 https://www.youtube.com/watch?v=hXkZqGi5mB4
