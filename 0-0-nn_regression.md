@@ -1,3 +1,5 @@
+Neural-Network 적용 전에 Input data를 Normalize 해야 하는 이유 ...
+https://goodtogreate.tistory.com/entry/Neural-Network-%EC%A0%81%EC%9A%A9-%EC%A0%84%EC%97%90-Input-data%EB%A5%BC-Normalize-%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0   
 
 https://machinelearningmastery.com/how-to-improve-neural-network-stability-and-modeling-performance-with-data-scaling/  
 https://machinelearningmastery.com/better-deep-learning/  
