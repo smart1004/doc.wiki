@@ -1,3 +1,4 @@
+https://blog.naver.com/qbxlvnf11/221449297033
 https://datascienceschool.net/view-notebook/51e147088d474fe1bf32e394394eaea7/
 
 https://www.kaggle.com/hugosjoberg/house-prices-prediction-using-keras/notebook
