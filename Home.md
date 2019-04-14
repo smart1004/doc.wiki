@@ -1,4 +1,8 @@
 Welcome to the doc wiki!
+
+
+https://www.kaggle.com/umerfarooq807/prediction-model-in-keras  
+
 * 케라스창시자에게 배우는 딥러닝  
 https://github.com/gilbutITbook/006975  
 
