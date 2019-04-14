@@ -1,4 +1,6 @@
 Welcome to the doc wiki!
+* 케라스창시자에게 배우는 딥러닝  
+https://github.com/gilbutITbook/006975  
 
 https://github.com/smart1004/doc/wiki/0-0-sales-forecast-lstm
 
