@@ -1,6 +1,10 @@
 prediction model in keras | Kaggle  
 https://www.kaggle.com/umerfarooq807/prediction-model-in-keras  
 
+backtest-machine-learning-models-time-series-forecasting  
+https://machinelearningmastery.com/backtest-machine-learning-models-time-series-forecasting/  
+
+
 https://blog.naver.com/qbxlvnf11/221449297033  
 https://datascienceschool.net/view-notebook/51e147088d474fe1bf32e394394eaea7/  
 
