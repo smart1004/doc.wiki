@@ -1,3 +1,5 @@
+time series cross validation keras
+
 prediction model in keras | Kaggle  
 https://www.kaggle.com/umerfarooq807/prediction-model-in-keras  
 
