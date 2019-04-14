@@ -1,5 +1,6 @@
 Welcome to the doc wiki!
 
+https://tykimos.github.io/2017/03/25/Fit_Talk/  
 
 https://www.kaggle.com/umerfarooq807/prediction-model-in-keras  
 
