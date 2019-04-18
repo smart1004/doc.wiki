@@ -1,4 +1,5 @@
 
+https://machinelearningmastery.com/start-here/#deep_learning_time_series
 
 Using a Keras Long Short-Term Memory (LSTM) Model to Predict Stock Prices
 
