@@ -1,20 +1,8 @@
 Welcome to the doc wiki!  
 
-* multivariate-time-series-forecasting-lstms-keras  
-https://machinelearningmastery.com/multivariate-time-series-forecasting-lstms-keras/  
+* LSTM-Long-Short-Term-Memory  
+https://github.com/smart1004/doc/wiki/0-0-LSTM-Long-Short-Term-Memory  
 
-
-* machine-learning-for-time-series-analysis  
-https://www.kaggle.com/niyamatalmass/machine-learning-for-time-series-analysis  
-
-https://tykimos.github.io/2017/03/25/Fit_Talk/  
-
-https://www.kaggle.com/umerfarooq807/prediction-model-in-keras  
-
-* 케라스창시자에게 배우는 딥러닝  
-https://github.com/gilbutITbook/006975  
-
-https://github.com/smart1004/doc/wiki/0-0-sales-forecast-lstm
 
 * regression  
 https://github.com/smart1004/doc/wiki/0-0-nn_regression  
