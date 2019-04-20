@@ -1,4 +1,7 @@
 Welcome to the doc wiki!  
+* matplotlib_chart  
+https://github.com/smart1004/doc/wiki/0-0-0-matplotlib_chart  
+
 * phm   
 https://github.com/smart1004/doc/wiki/0-0-0-phm  
 
