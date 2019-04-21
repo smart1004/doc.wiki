@@ -1,4 +1,8 @@
 Welcome to the doc wiki!  
+
+* Automated Feature Engineering and Model Scoring using IBM Watson Studio Local  
+https://github.com/IBM/model-mgmt-on-watson-studio-local  
+
 * matplotlib_chart  
 https://github.com/smart1004/doc/wiki/0-0-0-matplotlib_chart  
 
