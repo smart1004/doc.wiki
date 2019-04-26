@@ -1,4 +1,7 @@
 Welcome to the doc wiki!  
+* random-forest  
+https://github.com/smart1004/doc/wiki/11_random-forest-python  
+randomforestregressor gridsearchcv  
 
 * Automated Feature Engineering and Model Scoring using IBM Watson Studio Local  
 https://github.com/IBM/model-mgmt-on-watson-studio-local  
