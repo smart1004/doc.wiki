@@ -1,5 +1,5 @@
 
-
+https://github.com/OpenDataScienceLab/skdata/blob/master/notebooks/SkData-SciPyLA2017-Propose.ipynb
 
 https://mode.com/blog/python-data-cleaning-libraries
 
@@ -13,3 +13,4 @@ https://github.com/NathanEpstein/Dora
 * general  
 https://realpython.com/python-data-cleaning-numpy-pandas/  
 
+https://github.com/OpenDataScienceLab/skdata
