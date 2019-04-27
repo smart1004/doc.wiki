@@ -1,5 +1,7 @@
 11_random forest python
 
+{'colsample_bytree':[0.6],  'colsample_bylevel': [0.7,0.8,0.9],   'subsample': [0.7], 'objective':['reg:linear'], 'min_child_weight': [4], 'gamma':[0], 'max_depth': [3], 'learning_rate':[0.01, 0.1], 'n_estimators':[90, 100], 'random_state' : [2019],  'n_jobs': [-1]}
+
 {'colsample_bytree':[0.6],  'colsample_bylevel': [0.9, 1],   'subsample': [0.7], 'objective':['reg:linear'], 'min_child_weight': [4], 'gamma':[0], 'max_depth': [3], 'learning_rate':[0.1], 'n_estimators':[100, 120, 150], 'random_state' : [2019],  'n_jobs': [-1]}
 
 
