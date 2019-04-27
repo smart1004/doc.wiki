@@ -17,3 +17,5 @@ https://github.com/OpenDataScienceLab/skdata
 
 
 https://www.gamengineholic.com/mjbahmani/Machine-Learning-Workflow-with-Python
+
+https://medium.com/@rrfd/cleaning-and-prepping-data-with-python-for-data-science-best-practices-and-helpful-packages-af1edfbe2a3
