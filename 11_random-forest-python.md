@@ -1,4 +1,4 @@
-
+{'min_impurity_decrease': [0.0],  'min_samples_leaf': [5], 'min_samples_split': [2], 'n_estimators': [301],'random_state': [2019], 'bootstrap': [True], 'criterion': ['mse'],  'n_jobs': [-1]}
 
 {'random_state': [42], 'bootstrap': [True], 'criterion': ['mse'], 'min_impurity_decrease': [0.0], 'min_samples_leaf': [4], 'min_samples_split':[ 2], 'n_estimators': [301,501], 'n_jobs': [-1]}
 
