@@ -1,4 +1,7 @@
 Welcome to the doc wiki!  
+* xgboost  
+https://github.com/smart1004/doc/wiki/000_xgboost_-python  
+
 * random-forest  
 https://github.com/smart1004/doc/wiki/11_random-forest-python  
 randomforestregressor gridsearchcv  
