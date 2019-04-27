@@ -1,11 +1,18 @@
-{ 'n_estimators':[200, 300], 'n_jobs': [-1] }
 
-'max_features': ['auto', 'sqrt']
+
+{'random_state': [42], 'bootstrap': [True], 'criterion': ['mse'], 'min_impurity_decrease': [0.0], 'min_samples_leaf': [4], 'min_samples_split':[ 2], 'n_estimators': [301,501], 'n_jobs': [-1]}
+
+{ 'bootstrap': [True], 'max_depth': [80, 90, 100, 110], 'max_features': [2, 3], 'min_samples_leaf': [3, 4, 5], 'min_samples_split': [2, 8, 10], 'n_estimators': [200, 300], 'n_jobs': [-1]}
 
 randomforestregressor gridsearchcv
 
 https://towardsdatascience.com/hyperparameter-tuning-the-random-forest-in-python-using-scikit-learn-28d2aa77dd74
 
+
+
+{ 'n_estimators':[200, 300], 'n_jobs': [-1] }
+
+'max_features': ['auto', 'sqrt']
 {'bootstrap': [True, False],
  'max_depth': [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, None],
  'max_features': ['auto', 'sqrt'],
