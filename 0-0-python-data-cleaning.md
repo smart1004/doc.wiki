@@ -14,3 +14,6 @@ https://github.com/NathanEpstein/Dora
 https://realpython.com/python-data-cleaning-numpy-pandas/  
 
 https://github.com/OpenDataScienceLab/skdata
+
+
+https://www.gamengineholic.com/mjbahmani/Machine-Learning-Workflow-with-Python
