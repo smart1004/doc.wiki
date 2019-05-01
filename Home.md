@@ -1,4 +1,7 @@
 Welcome to the doc wiki!  
+* Image-vision-DL  
+https://github.com/smart1004/doc/wiki/0-0-Detect-Defects-Image-vision-DL  
+
 * xgboost  
 https://github.com/smart1004/doc/wiki/000_xgboost_-python  
 
