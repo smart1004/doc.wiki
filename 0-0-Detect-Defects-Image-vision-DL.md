@@ -6,4 +6,6 @@ https://github.com/rplawate/steel_plate
 
 https://github.com/abin24/Surface-Inspection-defect-detection-dataset  
 
+* SemanticSegmentation_DL  
+https://github.com/abin24/SemanticSegmentation_DL
 
