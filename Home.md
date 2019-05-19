@@ -1,4 +1,7 @@
 Welcome to the doc wiki!  
+* bayesian-optimization-CatBoost  
+https://github.com/smart1004/doc/wiki/0-0-0-bayesian-optimization-CatBoost  
+
 * steel_plate Surface  
 https://github.com/smart1004/doc/wiki/0-0-0-defect-defects-Surface-steel  
 
