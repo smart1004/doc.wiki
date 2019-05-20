@@ -1,4 +1,8 @@
 Welcome to the doc wiki!  
+catboost-vs-light-gbm-vs-xgboost   
+https://towardsdatascience.com/catboost-vs-light-gbm-vs-xgboost-5f93620723db?fbclid=IwAR0vRePIeNOkPKfP0m-dT1AK8KR9XG2maMZRSVM3k1oXqIPg-oaVGzJcYwk  
+
+
 * bayesian-optimization-CatBoost  
 https://github.com/smart1004/doc/wiki/0-0-0-bayesian-optimization-CatBoost  
 
