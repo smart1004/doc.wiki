@@ -1,6 +1,9 @@
 Welcome to the doc wiki!  
 
-https://github.com/automl/SMAC3
+
+* Sequential Model-based Algorithm Configuration  
+https://github.com/automl/SMAC3  
+http://www.automl.org/smac/  
 
 * catboost-vs-light-gbm-vs-xgboost   
 https://towardsdatascience.com/catboost-vs-light-gbm-vs-xgboost-5f93620723db?fbclid=IwAR0vRePIeNOkPKfP0m-dT1AK8KR9XG2maMZRSVM3k1oXqIPg-oaVGzJcYwk  
