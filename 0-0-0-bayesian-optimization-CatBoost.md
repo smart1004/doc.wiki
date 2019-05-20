@@ -1,6 +1,6 @@
 CatBoost learning_rate
 
-
+https://datascience.stackexchange.com/questions/29067/how-to-optimize-xgboost-performance-accuracy/29073
 
 ***** CatBoost bayesian-optimization
 https://www.kaggle.com/clair14/tutorial-bayesian-optimization
