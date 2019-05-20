@@ -1,5 +1,5 @@
 Welcome to the doc wiki!  
-
+https://pypi.org/project/hyperparameter-hunter/0.0.1/
 
 * Sequential Model-based Algorithm Configuration  
 https://github.com/automl/SMAC3  
