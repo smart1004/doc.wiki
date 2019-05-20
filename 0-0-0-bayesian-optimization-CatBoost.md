@@ -1,5 +1,10 @@
 CatBoost learning_rate
 
+**** CatBoost vs. Light GBM vs. XGBoost
+CatBoost의 튜닝 포인트가 난온다
+https://towardsdatascience.com/catboost-vs-light-gbm-vs-xgboost-5f93620723db?fbclid=IwAR0vRePIeNOkPKfP0m-dT1AK8KR9XG2maMZRSVM3k1oXqIPg-oaVGzJcYwk
+
+
 https://datascience.stackexchange.com/questions/29067/how-to-optimize-xgboost-performance-accuracy/29073
 
 ***** CatBoost bayesian-optimization
