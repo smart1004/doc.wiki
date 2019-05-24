@@ -1,5 +1,8 @@
 Welcome to the doc wiki!  
 
+* regression-error mse 등 평가지표  
+https://partrita.github.io/posts/regression-error/   
+
 
 * steel_plate Surface  
 https://github.com/smart1004/doc/wiki/0-0-0-defect-defects-Surface-steel  
