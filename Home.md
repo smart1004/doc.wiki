@@ -1,5 +1,9 @@
 Welcome to the doc wiki!  
 
+* hyperlearn_Numba rewritten Sklearn  
+https://github.com/danielhanchen/hyperlearn   
+50% faster, 50% less RAM Machine Learning. Numba rewritten Sklearn. SVD, NNMF, PCA, LinearReg, RidgeReg, Randomized, Truncated SVD/PCA, CSR Matrices all 50+% faster   
+
 * regression-error mse 등 평가지표  
 https://partrita.github.io/posts/regression-error/   
 
