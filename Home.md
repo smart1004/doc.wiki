@@ -1,5 +1,8 @@
 Welcome to the doc wiki!  
 
+https://www.kaggle.com/huntermcgushion/bayesian-hyperparameter-optimization-and-xgboost
+https://github.com/HunterMcGushion/hyperparameter_hunter
+
 * hyperlearn_Numba rewritten Sklearn  
 https://github.com/danielhanchen/hyperlearn   
 50% faster, 50% less RAM Machine Learning. Numba rewritten Sklearn. SVD, NNMF, PCA, LinearReg, RidgeReg, Randomized, Truncated SVD/PCA, CSR Matrices all 50+% faster   
