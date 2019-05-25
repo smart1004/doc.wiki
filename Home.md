@@ -1,4 +1,8 @@
 Welcome to the doc wiki!  
+* hyperparameter-optimization 툴들   
+https://brendanhasz.github.io/2019/03/28/hyperparameter-optimization.html   
+
+
 https://github.com/chmp/ipytest   
 
 https://www.kaggle.com/huntermcgushion/bayesian-hyperparameter-optimization-and-xgboost
