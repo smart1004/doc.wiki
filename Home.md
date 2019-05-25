@@ -1,4 +1,5 @@
 Welcome to the doc wiki!  
+https://github.com/chmp/ipytest   
 
 https://www.kaggle.com/huntermcgushion/bayesian-hyperparameter-optimization-and-xgboost
 https://github.com/HunterMcGushion/hyperparameter_hunter
