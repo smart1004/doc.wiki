@@ -1,6 +1,7 @@
 Welcome to the doc wiki!  
 * Labeling 작업  
 https://brunch.co.kr/@zigzag/13  
+https://darkpgmr.tistory.com/16   
 
 
 * hyperparameter-optimization 툴들   
