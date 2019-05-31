@@ -1,4 +1,8 @@
 Welcome to the doc wiki!  
+* Labeling 작업  
+https://brunch.co.kr/@zigzag/13  
+
+
 * hyperparameter-optimization 툴들   
 https://brendanhasz.github.io/2019/03/28/hyperparameter-optimization.html   
 
