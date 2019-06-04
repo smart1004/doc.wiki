@@ -1,4 +1,7 @@
 Welcome to the doc wiki!  
+
+https://www.imageeprocessing.com/2017/10/read-image-using-skimage-module.html   
+
 * scikit-image   
 https://scikit-image.org/docs/stable/auto_examples/  
 
