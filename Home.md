@@ -1,5 +1,5 @@
 Welcome to the doc wiki!  
-
+https://datascience.stackexchange.com/questions/8847/feature-extraction-of-images-in-python   
 https://www.imageeprocessing.com/2017/10/read-image-using-skimage-module.html   
 
 * scikit-image   
