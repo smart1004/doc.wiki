@@ -1,4 +1,7 @@
 Welcome to the doc wiki!  
+
+https://www.ibm.com/support/knowledgecenter/ko/SS3RA7_sub/modeler_crispdm_ddita/clementine/crisp_help/crisp_exploration_report_writing.html  
+
 https://datascience.stackexchange.com/questions/8847/feature-extraction-of-images-in-python   
 https://www.imageeprocessing.com/2017/10/read-image-using-skimage-module.html   
 
