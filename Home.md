@@ -1,4 +1,9 @@
 Welcome to the doc wiki!  
+
+* database-design-for-2d-matrix-algebra  
+https://stackoverflow.com/questions/3193496/database-design-for-2d-matrix-algebra  
+
+
 * Overview of KNIME Software  
 https://www.youtube.com/watch?v=oYHofs9ZHQ4  
 
