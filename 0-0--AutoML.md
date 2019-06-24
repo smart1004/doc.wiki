@@ -1,3 +1,6 @@
+https://www.slideshare.net/ssuserd82053/automl-81589138
+
+
 아래에 여러 툴의 리스트가 있다.  
 https://brendanhasz.github.io/2019/03/28/hyperparameter-optimization  
 
