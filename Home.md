@@ -1,4 +1,7 @@
 Welcome to the doc wiki!  
+* bayesian-optimization  
+http://research.sualab.com/introduction/practice/2019/02/19/bayesian-optimization-overview-1.html   
+
 
 * database-design-for-2d-matrix-algebra  
 https://stackoverflow.com/questions/3193496/database-design-for-2d-matrix-algebra  
