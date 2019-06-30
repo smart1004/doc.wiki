@@ -1,4 +1,9 @@
 Welcome to the doc wiki!  
+
+* 렉처노트 간 내용 복사   
+https://www.clien.net/service/board/cm_andro/10360637   
+
+
 * bayesian-optimization  
 http://research.sualab.com/introduction/practice/2019/02/19/bayesian-optimization-overview-1.html   
 
