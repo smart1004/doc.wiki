@@ -1,4 +1,8 @@
 Welcome to the doc wiki!  
+* 분류모델 (Classification)의 성능 평가  
+https://bcho.tistory.com/tag/F1%20score  
+F1 Score = 2*Precision*Recall/(Precision+Recall)   
+
 
 * 렉처노트 간 내용 복사   
 https://www.clien.net/service/board/cm_andro/10360637   
