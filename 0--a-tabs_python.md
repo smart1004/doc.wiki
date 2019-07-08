@@ -1,10 +1,12 @@
+* 아래 문장을 실행해서 virtualenv 설치를 완료했다.
 sudo python3 -m pip uninstall pip && sudo apt install python3-pip --reinstall   
 
-
-
-sudo apt-get install python3-pip   
 sudo pip3 install virtualenv    
 virtualenv -p python3.6 venv   
+
+* 아래 문장을 실행하니 virtualenv 설치가 안된다    
+sudo apt-get install python3-pip   
+
 
 #virtualenv venv   
 
