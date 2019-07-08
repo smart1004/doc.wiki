@@ -1,3 +1,7 @@
+sudo apt-get install python3.6
+
+
+
 * vertualenv
 https://m.blog.naver.com/cds0915/221276145307
 
