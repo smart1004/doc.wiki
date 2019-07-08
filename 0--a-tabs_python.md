@@ -1,6 +1,14 @@
-sudo apt-get install python3.6
+sudo apt-get install python3-pip
 
 
+https://www.fun25.co.kr/blog/ubuntu-16-04-python3-venv-setup/?category=002
+-----------
+sudo add-apt-repository ppa:jonathonf/python-3.6   
+sudo apt-get install python3.6   
+sudo apt-get virtualenv
+
+virtualenv -p python3.6 venv
+source ~/venv/bin/activate
 
 * vertualenv
 https://m.blog.naver.com/cds0915/221276145307
