@@ -8,7 +8,8 @@ virtualenv -p python3.6 venv
 sudo apt-get install python3-pip   
 
 
-#virtualenv venv   
+* virtualenv   
+https://gist.github.com/frfahim/73c0fad6350332cef7a653bcd762f08d   
 
 
 https://www.fun25.co.kr/blog/ubuntu-16-04-python3-venv-setup/?category=002
