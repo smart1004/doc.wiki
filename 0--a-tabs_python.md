@@ -1,3 +1,7 @@
+* Ubuntu 16.04에서 Python 3.6 사용하기   
+https://unipro.tistory.com/237
+
+
 sudo add-apt-repository ppa:jonathonf/python-3.6
 sudo apt-get install python3.6
 
