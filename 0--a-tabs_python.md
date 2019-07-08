@@ -1,3 +1,8 @@
+sudo add-apt-repository ppa:jonathonf/python-3.6
+sudo apt-get install python3.6
+
+
+
 * 아래 문장을 실행해서 virtualenv 설치를 완료했다.
 sudo python3 -m pip uninstall pip && sudo apt install python3-pip --reinstall   
 
