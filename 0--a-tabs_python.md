@@ -1,3 +1,7 @@
+sudo python3 -m pip uninstall pip && sudo apt install python3-pip --reinstall   
+
+
+
 sudo apt-get install python3-pip   
 sudo pip3 install virtualenv    
 virtualenv -p python3.6 venv   
