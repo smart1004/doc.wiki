@@ -2,8 +2,8 @@
 https://unipro.tistory.com/237
 
 
-sudo add-apt-repository ppa:jonathonf/python-3.6
-sudo apt-get install python3.6
+sudo add-apt-repository ppa:jonathonf/python-3.6   
+sudo apt-get install python3.6   
 
 
 
