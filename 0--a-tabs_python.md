@@ -1,4 +1,53 @@
 
+sudo apt-get update && sudo apt-get upgrade
+
+
+sudo apt-get install python3.7
+
+
+/cython/_device.c -o build/temp.linux-aarch64-3.6/zmq/backend/cython/_device.o
+  zmq/backend/cython/_device.c:4:20: fatal error: Python.h: No such file or directory
+  compilation terminated.
+  error: command 'aarch64-linux-gnu-gcc' failed with exit status 1
+  ----------------------------------------
+  ERROR: Failed building wheel for pyzmq
+
+
+
+    fatal error: Python.h: No such file or directory  wheel for pyzmq
+  compilation terminated.
+
+
+
+sudo apt-get 
+
+  sudo apt-get install python3-dev
+ sudo apt autoremove python3-dev
+
+
+
+sudo apt-get install python3-dev
+sudo apt-get install python3.6-dev
+
+sudo apt-get install python3-setuptools
+sudo easy_install3 pip
+
+
+
+pip3.6 install pyzmq
+
+
+
+pip3 install jupyter
+pip3 install jupyterlab
+
+
+
+
+
+
+
+------
 /cython/_device.c -o build/temp.linux-aarch64-3.6/zmq/backend/cython/_device.o
   zmq/backend/cython/_device.c:4:20: fatal error: Python.h: No such file or directory
   compilation terminated.
