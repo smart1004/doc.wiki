@@ -1,3 +1,12 @@
+sudo rm /usr/bin/python   
+sudo update-alternatives --install /usr/bin/python python /usr/bin/python2.7 1   
+sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.5 2   
+sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.6 3   
+sudo update-alternatives --config python   
+
+
+* Ubuntu 16.04에서 Python 3.6 사용하기: @@@@   
+https://unipro.tistory.com/237   
 
 python -V  
 python3 -V  
@@ -23,8 +32,7 @@ https://askubuntu.com/questions/1069295/python-3-6-6-to-ubuntu-16-04-1
 
 https://www.linuxondex.com/
 linuxondex Ubuntu
-* Ubuntu 16.04에서 Python 3.6 사용하기   
-https://unipro.tistory.com/237
+
 
 
 sudo add-apt-repository ppa:jonathonf/python-3.6   
