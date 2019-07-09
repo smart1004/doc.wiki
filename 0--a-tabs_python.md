@@ -1,3 +1,13 @@
+apt-get update && apt-get install python3-dev python3-pip build-essential libzmq3-dev   
+#pip3 install virtualenv   
+#virtualenv -p $(which python3) myenv   
+virtualenv -p python3.6 venv3     
+source venv3/bin/activate   
+pip install pyzmq   
+python -c 'import zmq; print(zmq.zmq_version())'   
+
+
+------------
 pip install --upgrade setuptools pip wheel   
 sudo ln -sf $( type -P pip ) /usr/bin/pip3      
 pip3 install Cython --install-option="--no-cython-compile"    
