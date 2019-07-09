@@ -1,3 +1,7 @@
+python3.6 -m venv .venv
+. .venv/bin/activate
+
+---
 sudo rm /usr/bin/python   
 sudo update-alternatives --install /usr/bin/python python /usr/bin/python2.7 1   
 sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.5 2   
