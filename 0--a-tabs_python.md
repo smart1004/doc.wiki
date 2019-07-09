@@ -1,4 +1,4 @@
-apt-get update && apt-get install python3-dev python3-pip build-essential libzmq3-dev   
+sudo apt-get update && apt-get install python3-dev python3-pip build-essential libzmq3-dev   
 #pip3 install virtualenv   
 #virtualenv -p $(which python3) myenv   
 virtualenv -p python3.6 venv3     
