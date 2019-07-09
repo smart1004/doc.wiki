@@ -1,3 +1,9 @@
+top@localhost:~$ source ./venv2/bin/activate
+(venv2) dextop@localhost:~$ 
+
+
+
+
 bash: ./venv2/bin/activate: Permission denied
 
 
