@@ -1,3 +1,8 @@
+bash: ./venv2/bin/activate: Permission denied
+
+
+
+
 virtualenv -p python3.6 venv2   
 .venv2/bin/activate   
 
