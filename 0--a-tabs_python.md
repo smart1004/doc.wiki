@@ -1,4 +1,11 @@
 
+python -V  
+python3 -V  
+python3.6 -V   
+
+
+
+출처: https://jaydenchoe.tistory.com/entry/우분투1604-LTS에-파이썬-36-설치하기 [알아두면 쓸모있는 여러가지 IT 잡학 지식]
 
 
 * 아래 명령어로 python3.6을 설치 완료했다.   
