@@ -1,5 +1,5 @@
-python3.6 -m venv .venv
-. .venv/bin/activate
+python3.6 -m venv .venv   
+. .venv/bin/activate  
 
 ---
 sudo rm /usr/bin/python   
