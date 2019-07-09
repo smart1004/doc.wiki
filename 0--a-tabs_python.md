@@ -1,9 +1,10 @@
 virtualenv -p python3.6 venv2   
+.venv2/bin/activate   
 
 * venv_사용법   
 https://zetawiki.com/wiki/Venv_%EC%82%AC%EC%9A%A9%EB%B2%95   
 python3.6 -m venv .venv1   
-. .venv1/bin/activate  
+.venv1/bin/activate  
 
 ---
 sudo rm /usr/bin/python   
