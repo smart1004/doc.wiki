@@ -1,3 +1,10 @@
+https://askubuntu.com/questions/1069295/python-3-6-6-to-ubuntu-16-04-1
+
+sudo add-apt-repository ppa:deadsnakes/ppa   
+sudo apt-get update   
+sudo apt-get install python3.6   
+
+
 Ubuntu 16.04  Python 3.6
 
 
