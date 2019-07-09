@@ -1,7 +1,7 @@
 pip install --upgrade setuptools pip wheel   
 sudo ln -sf $( type -P pip ) /usr/bin/pip3      
 pip3 install Cython --install-option="--no-cython-compile"    
-pip3 install pyzmq==17.0.0    
+pip3 install pyzmq     #얘는 에러난다. 왜나는지 모르겟다.    
 pip3 install jupyter   
 
 sudo apt-get install python3-pip # default password is "secret"
