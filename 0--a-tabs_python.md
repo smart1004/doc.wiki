@@ -1,3 +1,5 @@
+virtualenv -p python3.6 venv1   
+
 * venv_사용법   
 https://zetawiki.com/wiki/Venv_%EC%82%AC%EC%9A%A9%EB%B2%95   
 python3.6 -m venv .venv1   
