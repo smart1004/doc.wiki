@@ -1,3 +1,14 @@
+
+/cython/_device.c -o build/temp.linux-aarch64-3.6/zmq/backend/cython/_device.o
+  zmq/backend/cython/_device.c:4:20: fatal error: Python.h: No such file or directory
+  compilation terminated.
+  error: command 'aarch64-linux-gnu-gcc' failed with exit status 1
+  ----------------------------------------
+  ERROR: Failed building wheel for pyzmq
+
+
+--
+
 sudo apt-get update && sudo apt-get install python3-dev python3-pip build-essential libzmq3-dev   
 #pip3 install virtualenv   
 #virtualenv -p $(which python3) myenv   
