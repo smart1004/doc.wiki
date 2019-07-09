@@ -1,3 +1,11 @@
+Ubuntu 16.04  Python 3.6
+
+
+Python 3.6.6 to Ubuntu 16.04.1? - Ask Ubuntu   
+https://askubuntu.com/questions/1069295/python-3-6-6-to-ubuntu-16-04-1   
+
+https://www.linuxondex.com/
+linuxondex Ubuntu
 * Ubuntu 16.04에서 Python 3.6 사용하기   
 https://unipro.tistory.com/237
 
