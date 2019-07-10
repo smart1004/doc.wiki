@@ -1,4 +1,7 @@
 Welcome to the doc wiki!  
+* opencv 교육   
+http://www.kocw.net/home/search/kemView.do?kemId=434142   
+
 * 분류모델 (Classification)의 성능 평가  
 https://bcho.tistory.com/tag/F1%20score  
 F1 Score = 2*Precision*Recall/(Precision+Recall)   
