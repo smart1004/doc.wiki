@@ -1,4 +1,8 @@
 Welcome to the doc wiki!  
+* guild.ai   
+https://guild.ai/   
+https://github.com/guildai/guildai   
+
 * opencv 교육   
 http://www.kocw.net/home/search/kemView.do?kemId=434142   
 
