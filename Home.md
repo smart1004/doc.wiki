@@ -1,4 +1,7 @@
 Welcome to the doc wiki!  
+
+https://docs.microsoft.com/ko-kr/azure/machine-learning/service/tutorial-auto-train-models  
+
 * guild.ai   
 https://guild.ai/   
 https://github.com/guildai/guildai   
