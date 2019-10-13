@@ -10,12 +10,17 @@ https://tykimos.github.io/2017/01/27/CNN_Layer_Talk/
 * 파이썬 – 이미지에서 색깔의 점을 카운트  
 https://codeday.me/ko/qa/20190914/1453214.html  
 
+* python-opencv-color-spaces  
+https://realpython.com/python-opencv-color-spaces/  
+
 
 https://docs.microsoft.com/ko-kr/azure/machine-learning/service/tutorial-auto-train-models  
 
 * guild.ai   
 https://guild.ai/   
 https://github.com/guildai/guildai   
+
+
 
 * opencv 교육   
 http://www.kocw.net/home/search/kemView.do?kemId=434142   
