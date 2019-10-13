@@ -2,6 +2,7 @@ Welcome to the doc wiki!
 
 * combining-the-outputs-of-multiple-models-into-one-model  
 https://stackoverflow.com/questions/43150635/combining-the-outputs-of-multiple-models-into-one-model  
+https://discuss.pytorch.org/t/concatenate-layer-output-with-additional-input-data/20462
 
 * CNN_Layer_Talk  
 https://tykimos.github.io/2017/01/27/CNN_Layer_Talk/  
