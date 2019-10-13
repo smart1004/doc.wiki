@@ -1,5 +1,7 @@
 Welcome to the doc wiki!  
 
+https://github.com/smart1004/doc/wiki/0-0-0-defect-defects-Surface-steel
+
 * combining-the-outputs-of-multiple-models-into-one-model  
 https://stackoverflow.com/questions/43150635/combining-the-outputs-of-multiple-models-into-one-model  
 https://discuss.pytorch.org/t/concatenate-layer-output-with-additional-input-data/20462
