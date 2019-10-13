@@ -1,5 +1,11 @@
 Welcome to the doc wiki!  
 
+* CNN_Layer_Talk  
+https://tykimos.github.io/2017/01/27/CNN_Layer_Talk/  
+
+
+
+
 https://docs.microsoft.com/ko-kr/azure/machine-learning/service/tutorial-auto-train-models  
 
 * guild.ai   
