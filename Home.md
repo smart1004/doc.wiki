@@ -7,7 +7,8 @@ https://discuss.pytorch.org/t/concatenate-layer-output-with-additional-input-dat
 * CNN_Layer_Talk  
 https://tykimos.github.io/2017/01/27/CNN_Layer_Talk/  
 
-
+* 파이썬 – 이미지에서 색깔의 점을 카운트  
+https://codeday.me/ko/qa/20190914/1453214.html  
 
 
 https://docs.microsoft.com/ko-kr/azure/machine-learning/service/tutorial-auto-train-models  
