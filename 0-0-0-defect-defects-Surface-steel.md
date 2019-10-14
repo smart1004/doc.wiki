@@ -1,3 +1,6 @@
+https://github.com/rplawate/steel_plate/blob/master/extract_features.py
+
+https://github.com/FantacherJOY/Metal-Surface-Defect-Inspection/blob/master/Surface_defects_detection.py
 
 * histogram of images  gray-level  
 https://www.allaboutcircuits.com/technical-articles/image-histogram-characteristics-machine-learning-image-processing/  
