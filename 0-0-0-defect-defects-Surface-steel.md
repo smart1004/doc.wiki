@@ -1,19 +1,19 @@
 * https://github.com/marooncn/Defect-Detection-Classifier  :*****
+https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html  
+https://www.kaggle.com/ralshehhi/test-glcm  
+https://github.com/seanXYZ/SegDecNet  
 
-https://www.kaggle.com/ralshehhi/test-glcm
-https://github.com/seanXYZ/SegDecNet
 
+https://scikit-image.org/docs/dev/api/skimage.feature.html  
 
-https://scikit-image.org/docs/dev/api/skimage.feature.html
+https://towardsdatascience.com/quality-inspection-in-manufacturing-using-deep-learning-based-computer-vision-daa3f8f74f45  
 
-https://towardsdatascience.com/quality-inspection-in-manufacturing-using-deep-learning-based-computer-vision-daa3f8f74f45
+* https://towardsdatascience.com/deep-learning-computer-vision-and-automated-optical-inspection-774e8ca529d3  
+* https://github.com/rplawate/steel_plate/blob/master/extract_features.py  
 
-* https://towardsdatascience.com/deep-learning-computer-vision-and-automated-optical-inspection-774e8ca529d3
-* https://github.com/rplawate/steel_plate/blob/master/extract_features.py
+https://blog.naver.com/neverabandon/221060264236   glcm c소스코드  
 
-https://blog.naver.com/neverabandon/221060264236   glcm c소스코드
-
-https://mc.ai/detect-surface-defect-using-convolutional-neural-networks/
+https://mc.ai/detect-surface-defect-using-convolutional-neural-networks/  
 
 https://www.raddq.com/automated-ivc-filter-detection/
 
