@@ -1,4 +1,8 @@
+* https://github.com/marooncn/Defect-Detection-Classifier  :*****
+
 https://www.kaggle.com/ralshehhi/test-glcm
+https://github.com/seanXYZ/SegDecNet
+
 
 https://scikit-image.org/docs/dev/api/skimage.feature.html
 
