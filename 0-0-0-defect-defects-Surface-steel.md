@@ -1,5 +1,5 @@
-https://towardsdatascience.com/deep-learning-computer-vision-and-automated-optical-inspection-774e8ca529d3
-https://github.com/rplawate/steel_plate/blob/master/extract_features.py
+* https://towardsdatascience.com/deep-learning-computer-vision-and-automated-optical-inspection-774e8ca529d3
+* https://github.com/rplawate/steel_plate/blob/master/extract_features.py
 
 https://github.com/FantacherJOY/Metal-Surface-Defect-Inspection/blob/master/Surface_defects_detection.py
 
