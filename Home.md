@@ -2,6 +2,7 @@
 
 Welcome to the doc wiki!  
 https://github.com/fchollet/deep-learning-models/
+https://www.kaggle.com/c/intel-mobileodt-cervical-cancer-screening/discussion/30134
 
 https://github.com/smart1004/doc/wiki/0-0-0-defect-defects-Surface-steel
 
