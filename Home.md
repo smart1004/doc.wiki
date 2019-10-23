@@ -1,6 +1,8 @@
- 
-
 Welcome to the doc wiki!  
+* flow_from_dataframe 한글  
+https://blog.naver.com/youseok0/221574784146  
+
+
 https://github.com/fchollet/deep-learning-models/
 https://www.kaggle.com/c/intel-mobileodt-cervical-cancer-screening/discussion/30134
 
