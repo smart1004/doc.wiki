@@ -1,6 +1,7 @@
 Welcome to the doc wiki!  
 * flow_from_dataframe 한글  
 https://blog.naver.com/youseok0/221574784146  
+https://blog.naver.com/yu_seon_kim/221612067393   
 
 
 https://github.com/fchollet/deep-learning-models/
