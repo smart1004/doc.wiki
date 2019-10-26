@@ -1,4 +1,9 @@
 Welcome to the doc wiki!  
+
+
+* AutoEncoder로 파생변수 만들기 -2 (모델링 파트) Catboost   
+https://data-newbie.tistory.com/165  
+
 http://www.ciokorea.com/news/38148
 
 * flow_from_dataframe 한글  
