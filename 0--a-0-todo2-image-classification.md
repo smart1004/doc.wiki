@@ -1,3 +1,5 @@
+https://alan.do/deep-gradient-boosted-learning-4e33adaf2969
+
  
 https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html
 2019.10.21. 09:09
