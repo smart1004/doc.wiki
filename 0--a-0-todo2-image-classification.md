@@ -1,6 +1,52 @@
-https://alan.do/deep-gradient-boosted-learning-4e33adaf2969
+@@@@@@
+Image-Classification-with-CNN-RF/Image_classification _with _CNN+RF.ipynb at master · dhwanirc/Image-Classification-with-CNN-RF · GitHub
+https://github.com/dhwanirc/Image-Classification-with-CNN-RF/blob/master/Image_classification%20_with%20_CNN%2BRF.ipynb
+2019.10.28. 05:38
+  
+
+https://alan.do/deep-gradient-boosted-learning-4e33adaf2969 
+ 
+Recognize written Numbers in pure Python (without any ML-Library)
+https://medium.com/@joel.barmettler/this-little-image-classifier-is-a-showcase-of-how-easy-it-is-to-create-a-functional-image-a959bdad9f05
+2019.10.28. 04:57
+  
+ 
+GitHub - geojames/Self-Supervised-Classification: Python code for self-supervised classification of remotely sensed imagery - part of the Deep Riverscapes project
+https://github.com/geojames/Self-Supervised-Classification
+2019.10.28. 05:20 
+PraveenDubba/Image-Classification-using-Random-Forest · GitHub
+https://github.com/PraveenDubba/Image-Classification-using-Random-Forest?files=1
+2019.10.28. 05:29 
 
  
+GitHub - PreibischLab/image_RF: Image analysis random forest classifier
+https://github.com/PreibischLab/image_RF
+2019.10.28. 05:48
+ 
+ 
+ 
+ 
+Random-Forest-Image-Classification-using-Python/Random-Forest-Image-Classification-using-Python.py at master · 87surendra/Random-Forest-Image-Classification-using-Python · GitHub
+https://github.com/87surendra/Random-Forest-Image-Classification-using-Python/blob/master/Random-Forest-Image-Classification-using-Python.py
+2019.10.28. 05:55 
+ 
+dgriffiths3/ml_segmentation · GitHub
+https://github.com/dgriffiths3/ml_segmentation?files=1
+2019.10.28. 07:13 
+ 
+Frequency distribution histograms and statistics of pixel values for... | Download Scientific Diagram
+https://www.researchgate.net/figure/Frequency-distribution-histograms-and-statistics-of-pixel-values-for-lactate-pyruvate_fig3_6628788
+2019.10.28. 07:21 
+ 
+image pixel statistics
+2019.10.28. 07:25  
+ 
+How to Load and Manipulate Images for Deep Learning in Python With PIL/Pillow
+
+https://machinelearningmastery.com/how-to-load-and-manipulate-images-for-deep-learning-in-python-with-pil-pillow/
+2019.10.28. 07:29 
+
+---- 
 https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html
 2019.10.21. 09:09
  
