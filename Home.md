@@ -1,4 +1,6 @@
 Welcome to the doc wiki!  
+* HOG descriptor mnist_compare  
+https://github.com/dpetrini/mnist_compare  
 
 
 * AutoEncoder로 파생변수 만들기 -2 (모델링 파트) Catboost   
