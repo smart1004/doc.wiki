@@ -1,3 +1,5 @@
+* 특성 추출   
+https://subinium.github.io/Keras-5-2/  
 @@@@@@
 Image-Classification-with-CNN-RF/Image_classification _with _CNN+RF.ipynb at master · dhwanirc/Image-Classification-with-CNN-RF · GitHub
 https://github.com/dhwanirc/Image-Classification-with-CNN-RF/blob/master/Image_classification%20_with%20_CNN%2BRF.ipynb
