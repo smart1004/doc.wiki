@@ -1,10 +1,8 @@
 @@@@@@
 Image-Classification-with-CNN-RF/Image_classification _with _CNN+RF.ipynb at master · dhwanirc/Image-Classification-with-CNN-RF · GitHub
 https://github.com/dhwanirc/Image-Classification-with-CNN-RF/blob/master/Image_classification%20_with%20_CNN%2BRF.ipynb
-2019.10.28. 05:38
-  
-
-https://alan.do/deep-gradient-boosted-learning-4e33adaf2969 
+@@@@@   
+https://alan.do/deep-gradient-boosted-learning-4e33adaf2969     
  
 Recognize written Numbers in pure Python (without any ML-Library)
 https://medium.com/@joel.barmettler/this-little-image-classifier-is-a-showcase-of-how-easy-it-is-to-create-a-functional-image-a959bdad9f05
