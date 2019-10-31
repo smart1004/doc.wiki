@@ -1,4 +1,7 @@
 Welcome to the doc wiki!  
+* regression  한글
+https://www.tensorflow.org/tutorials/keras/regression?hl=ko  
+
 * HOG descriptor mnist_compare  
 https://github.com/dpetrini/mnist_compare  
 
