@@ -1,4 +1,7 @@
 Welcome to the doc wiki!  
+
+https://towardsdatascience.com/custom-tensorflow-loss-functions-for-advanced-machine-learning-f13cdd1d188a
+
 * regression  한글
 https://www.tensorflow.org/tutorials/keras/regression?hl=ko  
 
