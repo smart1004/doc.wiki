@@ -1,7 +1,6 @@
 Welcome to the doc wiki!  
 * a_model_in_keras 설계    
 https://frhyme.github.io/machine-learning/a_model_in_keras/   
-https://frhyme.github.io/machine-learning/a_model_in_keras/   
 
 https://towardsdatascience.com/a-line-by-line-laymans-guide-to-linear-regression-using-tensorflow-3c0392aa9e1f
 
