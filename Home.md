@@ -1,14 +1,3 @@
-안녕하세요. 매니저님.
-길이, 폭, 두께별로 몇 등분할지 결정하셨는지요?
-이 결정에 따라 데이터베이스 설계 변경작업, 
-이미지결함 정량화 프로그램 수정,
-화면  수정 작업을 해야 해서 시간이 촉박합니다.
-(작업 진행을 못하고 있습니다.)
-결정되는데로 가능한 빨리 알려 주십시오. 
-항상 도움주심에 감사드립니다.
-성경욱 드림
-
-
 Welcome to the doc wiki!  
 * a_model_in_keras 설계    
 https://frhyme.github.io/machine-learning/a_model_in_keras/   
