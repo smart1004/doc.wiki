@@ -5,3 +5,5 @@ boxplot(score ~ gender, data)
 이런 경우에는 Z에 조건화하여 X와Y간의 상관계를 산출할 필요가 있다. 이러한 상관계수를 무엇이라? | 
 편상관(partial correlation)
 
+여러 대상 간의 관계에 대한 수치적자료를 이용해 유사성에 대한 측정치를 상대적 저리로 시각화 하는 방법은?|
+다차원척도법(Multidimensional Scaling)
