@@ -1,4 +1,9 @@
 Welcome to the doc wiki!  
+
+딥러닝 분야별 State-of-the-art (SOTA) 브라우저
+출처: https://3months.tistory.com/493 [Deep Play]
+
+
 * a_model_in_keras 설계    
 https://frhyme.github.io/machine-learning/a_model_in_keras/   
 
